@@ -1,29 +1,41 @@
-# Candidata integrada da Etapa 7
+# V.I.G.I.A. — candidata reproduzível
 
-Entrada principal: **frontend/ (Next)**. Demo pública em /; operação protegida em /operacao. Execução, câmera/URL e publicação: [CANDIDATA_ETAPA7](docs/CANDIDATA_ETAPA7.md). O conteúdo abaixo descreve o frontend Vite preservado como referência histórica.
+Protótipo de apoio à supervisão de cargas suspensas. Não é sistema de segurança certificado, não substitui controles operacionais e não garante segurança por ausência de alerta.
 
-# V.I.G.I.A. — site da demo
+**Entrada principal: `frontend/` (Next).** `/` abre a demonstração sintética sem login; `/operacao` exige autenticação e grants. `web/` (Vite) e a ponte de ingest/Blob são referências históricas e não são a publicação desta candidata.
 
-Front público (Vite + TypeScript) servido na Vercel, com replay das câmeras
-processadas e cartão ao vivo alimentado pela ponte PC → Vercel.
+## Estado comprovado
 
-## Decisões registradas
+- Geometria: 27/27 critérios originais e 27/27 na verificação com cinco sementes; limites/gabaritos preservados. Comparação completa em [COMPARACAO_27](reports/etapa7-fechamento/COMPARACAO_27.md).
+- Motor: YOLO/CUDA real em vídeo sintético gravado. Câmera foi exercitada com captura simulada; não é prova de webcam, RTSP ou pessoa real.
+- API, autenticação por papel, isolamento, clipes/Range e estados possuem testes executáveis. Clipes FMP4 mantêm download e mensagem de incompatibilidade; reprodução não é presumida.
+- A candidata está no GitHub. **Não há novo deployment Vercel nem prova móvel desta versão.** Túnel externo, redes móveis, som/vibração físicos e tecla Q dependente de aprovação continuam pendentes.
 
-- **B5 — `ine.mp4` (02/12):** nenhuma pessoa entrou em zona vermelha/amarela
-  (100% `g`, `lv=green`, 0 alertas). Cena tratada como **"sem alerta (correto)"**;
-  `startAt_s = 7` (trecho com 2 pessoas visíveis). Não há falso negativo a esconder.
+## Começar
 
-## URL de produção
+Use Windows e Node 24. O ambiente Python validado é 3.12.10. Instalação, comandos completos, variáveis apenas por nome e reprodução: [OPERACAO](docs/ENTREGA_OPERACAO.md).
 
-- _(preencher no B9, só a URL de produção curta — nunca a de deployment)_
+```powershell
+cd frontend
+npm ci
+npm test
+npm run typecheck
+npm run build
+cd ..
+python scripts/demo_candidate.py
+```
 
-## Organização do projeto
+Com os ambientes `.venv-api` e `.venv-engine` preparados, abrir `http://localhost:3177`. O replay público é esquemático e histórico. O launcher encerra os filhos próprios pelo TTL; portas ocupadas são recusadas. Para o fallback só de replay, iniciar Next sem API/motor conforme o guia.
 
-Consulte `ESTRUTURA.md` para ver a divisão atual das pastas. Guias operacionais ficam em `docs/guias/`, planos em `docs/planos/` e materiais de demonstração em `docs/demos/`.
+Para arquivo sintético com motor, preparar a calibração compatível em uma saída nova, usar `--public-synthetic --headless` e aguardar a run atual. Câmera/URL real usa `--mode camera` e não é publicada automaticamente. Nunca reutilizar grants/IDs de outra run ou substituir associação humana por cor em pessoas reais.
 
-- Início rápido da API: `iniciar-api.bat`
-- Demo com vídeo/câmera: `iniciar-demo-api.bat`
-- Aplicativo desktop: `iniciar.bat`
-- Fluxo ao vivo completo local: `iniciar-ao-vivo.bat 0 celular-hotel`
-- Ponte para Vercel: `iniciar-ponte-vercel.bat https://SEU-SITE.vercel.app`
-- Guia completo: `docs/GUIA_AO_VIVO_VERCEL.md`
+## Entrega e evidências
+
+- [Fechamento da Etapa 7](reports/etapa7-fechamento/RESULTADO.md): causa, antes/depois e QA atualizado.
+- [Entrega da Etapa 8](reports/etapa8-entrega/RESULTADO.md): reprodução limpa, estado e pendências.
+- [Roteiro e checklist](docs/ROTEIRO_DEMO.md).
+- [Instalação, operação, fallback e rollback](docs/ENTREGA_OPERACAO.md).
+- [Publicação autenticada](docs/PUBLICACAO_AUTENTICADA.md): somente o projeto identificado; sem destino anônimo alternativo.
+- [Relatório anterior da integração](reports/etapa7-integracao/RESULTADO.md), mantido como histórico.
+
+Os arquivos `requirements-*-validated.txt` registram versões observadas; não constituem garantia de instalação em qualquer GPU/driver. Modelos, calibração, geometria, tracking e latência precisam ser verificados no ambiente real. Precisão/recall de YOLO e certificação operacional não foram demonstrados.

@@ -1,3 +1,4 @@
+> Atualização da candidata: a entrada principal é frontend/ (Next), `/` público sintético e `/operacao` protegido. Os procedimentos canônicos atuais estão em ENTREGA_OPERACAO.md, PUBLICACAO_AUTENTICADA.md e ROTEIRO_DEMO.md. O roteiro QA abaixo é uma especificação de aceitação, não um conjunto de resultados; consulte os relatórios de fechamento/entrega. Ambiente validado: Python 3.12.10, Node 24; suíte Python atual 61 casos. A publicação externa atual e as provas físicas continuam pendentes.
 # V.I.G.I.A. | Guia de integração e QA
 
 **Entrega técnica para Ivan — Frontend e QA**  
@@ -517,156 +518,21 @@ function canSeeAlert(session: { role: string },
 
 O supervisor pode ver todas as ocorrências autorizadas; trabalhador recebe somente as suas. Não repassar o payload bruto de telemetria, lista de pessoas ou métricas globais ao trabalhador se isso revelar dados de terceiros. Retornar uma projeção mínima, remover outros IDs do alerta, e não dar acesso a clipes com imagens de terceiros sem política explícita. O botão de login sozinho não é uma barreira de autorização. Se rastreamento for perdido, ID mudar ou execução reiniciar, exigir nova associação; não sinalizar "você está seguro" por ausência de alerta.
 
-## 7. Acesso pela internet: ngrok + Vercel
+## 7. Acesso externo protegido — candidata Next
 
-### 7.1. Abrir túnel protegido (terminal 3, PC de Ivan)
+O caminho atual é Next → HTTPS ngrok GET com Basic → ingresso local fixo → FastAPI em loopback. Login/logout permanecem no Next. Não expor a câmera/API bruta ou usar CORS como autenticação. Não há nova URL publicada nesta candidata; os deployments da Etapa 6 foram retirados e não comprovam este commit.
 
-O ngrok é a opção de demonstração recomendada por ter domínio de desenvolvimento atribuído à conta. [Instalação oficial](https://ngrok.com/download/windows) e [documentação de domínios](https://ngrok.com/docs/gateway/domains/index). Faça login, instale o agente e configure o authtoken individual, sem compartilhá-lo:
+Preparação local e sequência autenticada no projeto madagasqueiros/vigia-demo-etapa6: [PUBLICACAO_AUTENTICADA](PUBLICACAO_AUTENTICADA.md). O destino anônimo alternativo foi rejeitado e não deve ser usado. Conferir conta/quota antes de publicar, dados privados somente como Sensitive Production, Preview sem segredos e VIGIA_ALLOW_LOCAL_HTTP ausente. Novas run/associações exigem dados atuais; associação automática por cor vale somente para figuras sintéticas.
 
-```powershell
-ngrok version
-ngrok config add-authtoken SEU_TOKEN
-```
-
-Crie um arquivo local `ngrok-policy.yml` fora do Git (não inclui-lo no ZIP público). Configure uma senha longa e aleatória, diferente da senha de qualquer funcionário. Política de exemplo baseada na documentação oficial de [autenticação](https://ngrok.com/docs/gateway/traffic-policy/examples/add-authentication) e [bloqueio de métodos](https://ngrok.com/docs/gateway/traffic-policy/examples/block-unwanted-requests):
-
-```yaml
-on_http_request:
-  - expressions:
-      - "req.method != 'GET'"
-    actions:
-      - type: deny
-        config:
-          status_code: 403
-  - actions:
-      - type: basic-auth
-        config:
-          credentials:
-            - "vigia-vercel:SUBSTITUA_POR_SENHA_ALEATORIA_LONGA"
-```
-
-A política bloqueia gravações públicas e exige autenticação HTTP Basic para leituras. O motor continua enviando POST diretamente ao localhost, sem alteração. As credenciais dessa política são exclusivas do servidor Next.js; não distribuir aos trabalhadores. Não confundir authtoken ngrok (para iniciar o agente) com usuário/senha da política (para requisições HTTP).
-
-```powershell
-ngrok http 8000 --traffic-policy-file ngrok-policy.yml
-```
-
-Copie a URL HTTPS exibida no terminal. Se a política não for aceita pela conta/agente, **não remova as proteções para continuar**: atualize o agente ou escolha alternativa protegida. Não foi possível testar um túnel real sem a conta de Ivan. Confirme a disponibilidade, os créditos e limites do plano no painel ngrok.
-
-### 7.2. Teste obrigatório de segurança
-
-No PowerShell, substitua o domínio pelo real. `curl.exe -u vigia-vercel` solicita a senha sem escrevê-la no comando:
-
-```powershell
-$public = 'https://SEU-DOMINIO.ngrok-free.dev'
-# Deve falhar: sem credencial
-curl.exe -i -H 'ngrok-skip-browser-warning: 1' "$public/api/v1/health"
-# Deve retornar 200 e JSON
-curl.exe -i -u vigia-vercel -H 'ngrok-skip-browser-warning: 1' "$public/api/v1/health"
-# Mesmo autenticado, escrita externa deve ser bloqueada (403)
-curl.exe -i -u vigia-vercel -H 'ngrok-skip-browser-warning: 1' -X POST -H 'Content-Type: application/json' -d '{}' "$public/api/v1/runs"
-```
-
-Só prosseguir se a leitura sem credenciais for negada, a leitura autenticada retornar JSON 200 e a escrita não chegar ao FastAPI. Verifique também pelo celular usando 4G/5G (via frontend autenticado, não com senha do túnel). Use apenas dados de teste autorizados e encerre o túnel após a demo.
-
-Cloudflare é uma alternativa: use um túnel nomeado protegido por Cloudflare Access e service token para o servidor Vercel, mais controle de métodos/rotas (não incluído neste guia como configuração pronta). Não utilize Quick Tunnel sem proteção para dados de trabalhadores. Para integração server-to-server consulte https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/.
-
-### 7.3. Variáveis de ambiente do frontend
-
-Na Vercel: Project → Settings → Environment Variables. Em desenvolvimento local, `.env.local` (ignorado pelo Git). Exemplo, não são segredos reais:
-
-```dotenv
-VIGIA_BACKEND_URL=https://SEU-DOMINIO.ngrok-free.dev/api/v1
-VIGIA_TUNNEL_USER=vigia-vercel
-VIGIA_TUNNEL_PASSWORD=SUBSTITUIR
-VIGIA_USERS_JSON=[...]
-VIGIA_SESSION_SECRET=SEGREDO_ALEATORIO_INDEPENDENTE
-```
-
-`VIGIA_BACKEND_URL` acima é a base do cliente Next.js, **com `/api/v1`**; não é o `VIGIA_API_URL` do motor. Configure as variáveis no ambiente Production/Preview correspondente e faça novo deploy após alterações. Use apenas no servidor. Veja [documentação Vercel](https://vercel.com/docs/environment-variables/managing-environment-variables).
-
-### 7.4. Cliente HTTP server-side (Next.js App Router)
-
-Estrutura recomendada no frontend de Ivan, ainda não incluída no ZIP do backend:
-
-```text
-frontend/
-  app/api/vigia/status/route.ts
-  app/api/vigia/alerts/route.ts
-  app/api/vigia/runs/route.ts
-  app/api/vigia/telemetry/route.ts
-  app/api/vigia/metrics/route.ts
-  app/api/vigia/clips/[eventId]/route.ts
-  lib/vigia-server.ts
-  lib/auth.ts                  # login/sessão/pareamento a implementar
-```
-
-`lib/vigia-server.ts` (helper de exemplo para consultas JSON; precisa ser chamado apenas por rotas autenticadas):
-
-```ts
-import 'server-only';
-
-const allowed = new Set(['health', 'runs', 'status', 'telemetry/latest', 'alerts', 'metrics']);
-
-export async function vigiaGet(path: string, query: Record<string, string> = {}) {
-  if (!allowed.has(path)) throw new Error('Rota não permitida');
-  const base = process.env.VIGIA_BACKEND_URL;
-  const user = process.env.VIGIA_TUNNEL_USER;
-  const password = process.env.VIGIA_TUNNEL_PASSWORD;
-  if (!base || !user || !password) throw new Error('Backend não configurado');
-  const url = new URL(`${base.replace(/\/$/, '')}/${path}`);
-  for (const [key, value] of Object.entries(query)) url.searchParams.set(key, value);
-  const token = Buffer.from(`${user}:${password}`).toString('base64');
-  const res = await fetch(url, {
-    method: 'GET', cache: 'no-store', redirect: 'error',
-    headers: {
-      Authorization: `Basic ${token}`,
-      'ngrok-skip-browser-warning': '1',
-      Accept: 'application/json',
-    },
-    signal: AbortSignal.timeout(4000),
-  });
-  if (!res.headers.get('content-type')?.includes('application/json')) {
-    throw new Error(`Resposta upstream não JSON: ${res.status}`);
-  }
-  return { status: res.status, body: await res.json() };
-}
-```
-
-Use runtime Node.js no Next.js (Buffer); instale `server-only` se necessário. O helper não implementa login nem autorização. **Não crie um proxy catch-all que aceite método, destino ou caminho arbitrário.** Implemente handlers específicos, validando UUID, limite/offset e acesso à sessão. Propague erros apropriados sem divulgar segredos.
-
-Exemplo do fluxo de `GET /api/vigia/alerts` (esqueleto; `requireSession`, `authorizeRun` e `canSeeAlert` devem ser implementados/conectados ao login, não são funções do backend entregue):
-
-```ts
-// Pseudocódigo de Route Handler — completar autenticação antes de publicar.
-// 1. requireSession(request) -> 401 se ausente
-// 2. validar run_id, offset (>=0), limit (1..100)
-// 3. authorizeRun(session, run_id) -> 403 se não associado/autorizado
-// 4. const result = await vigiaGet('alerts', {run_id, offset, limit});
-// 5. se result.status != 200, propagar erro controlado
-// 6. const raw = result.body; // array da FastAPI
-// 7. items = raw.filter(alert => canSeeAlert(session, assignment, alert));
-// 8. trabalhador: remover IDs alheios e campos desnecessários de items
-// 9. retornar {items, nextOffset: offsetNumerico + raw.length}
-//    com Cache-Control: private, no-store
-```
-
-A rota de status também deve verificar acesso à execução e fornecer apenas campos autorizados. Se ocultar `alerts_count` do trabalhador por privacidade, ajuste o polling para avançar até uma página curta/vazia, sem usar a contagem global. Para detalhes de um alerta e clipes, valide IDs e autorização no servidor antes de consultar o endpoint de evidência. O proxy de clipe deve lidar com Range (quando necessário), Content-Type/Content-Range e streaming dentro dos limites do ambiente Vercel; validar o tamanho real e reprodução em celular. Não enviar a URL Basic Auth ou as credenciais ao navegador. Para a primeira demo, pode restringir clipes ao supervisor e usar o dashboard local como fallback.
-
-Se o frontend atual for React/Vite estático, crie funções server-side equivalentes na Vercel ou um backend intermediário. Não coloque credenciais em variáveis `VITE_` ou `NEXT_PUBLIC_`. O acesso do navegador à mesma origem Vercel evita CORS entre navegador e FastAPI; o CORS não é mecanismo de autenticação. O endereço `127.0.0.1` na Vercel NÃO aponta para o PC de Ivan.
-
-### 7.5. Custos de polling e latência
-
-O [limite documentado](https://ngrok.com/docs/pricing-limits) do plano gratuito consultado em 28/11/2026 é de até 20 mil requisições HTTP e 1 GB de transferência de saída por mês, além de limites de uso/crédito. Quatro consultas upstream por segundo por cliente multiplicam rapidamente a carga. Exemplo: 3 celulares × 2 consultas/s × 300 s = 1.800 requisições em 5 minutos. Faça polling apenas quando necessário, reduza páginas repetidas e monitore a quota. Não confundir RTT do túnel com FPS do modelo.
-
+O navegador usa a origem Next. Credenciais do túnel/Redis/sessão não devem ir ao cliente, argumentos ou chat. A superfície pública mínima não aceita run_id/track/destino arbitrários nem câmera real. Preservar allowlist, tamanho, timeout, autenticação, autorização e Range/If-Range. Desligar túnel e recursos próprios após a janela. RTT externo, rede móvel e validação física só são registrados após execução na versão atual.
 ## 8. QA — roteiro de aceitação
 
 Execute em ordem; registre data, versão do ZIP/commit, Python, Torch, CUDA, GPU, vídeo, navegador, aparelho e resultado. Os testes abaixo são instruções de QA, não resultados de validação em Ivan.
 
 | ID | Teste | Critério esperado |
 |---|---|---|
-| QA-01 | API inicia / health / Swagger | HTTP 200, 13 operações disponíveis |
-| QA-02 | `pytest -q` | 33 testes passam na versão entregue |
+| QA-01 | API inicia / health / Swagger | HTTP 200, 15 operações disponíveis na candidata |
+| QA-02 | `pytest -q` | 61 testes Python na candidata; ver relatório atual |
 | QA-03 | Simulador com `--keep-open` | run criado, alerta ID 3, sem duplicata, depois stale |
 | QA-04 | Nova execução sem frame | status waiting; latest 404 tratado como espera |
 | QA-05 | Frame menor ou conflitante | 409; último frame não sobrescrito |

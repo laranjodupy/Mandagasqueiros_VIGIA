@@ -1,7 +1,8 @@
 /** Local preparation only: no provider request and no secret transport. */
 import fs from 'node:fs/promises';import path from 'node:path';import nextEnv from '@next/env';
-const root=process.cwd(),report=path.resolve('../reports/etapa7-integracao'),stage=path.resolve('../reports/etapa7-integracao/local/deployment-source');
-await fs.mkdir(stage,{recursive:true});
+const root=process.cwd(),report=path.resolve(process.env.VIGIA_PREPARE_REPORT_DIR??'../reports/etapa8-entrega'),stage=path.resolve(process.env.VIGIA_PREPARE_DIR??'../reports/etapa8-entrega/local/deployment-source');
+if(await fs.readdir(stage).then(items=>items.length>0,()=>false))throw Error('staging_directory_must_be_empty');
+await fs.mkdir(stage,{recursive:true});await fs.mkdir(report,{recursive:true});
 nextEnv.loadEnvConfig(process.env.VIGIA_AUDIT_ENV_DIR??root,false,{info(){},error(){}},true);
 const markers=Object.entries(process.env).filter(([k,v])=>/^VIGIA_.*(TOKEN|PASSWORD|SECRET|REDIS_URL)$/.test(k)&&v&&v.length>15).map(([,v])=>v!);
 const files:string[]=[];

@@ -1,3 +1,5 @@
+> Procedimento atualizado da entrega: [ENTREGA_OPERACAO](ENTREGA_OPERACAO.md). Publicação: [PUBLICACAO_AUTENTICADA](PUBLICACAO_AUTENTICADA.md).
+
 # Versão candidata integrada — Etapa 7
 
 A entrada principal é **frontend/ (Next)**: `/` abre a demonstração sintética sem login; `/operacao` mantém autenticação, papéis, grants e clipes autorizados. `web/` foi preservado como referência do frontend Vite, mas não é a publicação desta candidata. Não publicar os antigos endpoints públicos de ingest/snapshot/clip ou iniciar a ponte Blob do Vite para dados reais.
@@ -21,7 +23,7 @@ Replay de telemetria é uma representação esquemática de vídeo sintético gr
 
 ## Testes Python com os ambientes separados existentes
 
-Na máquina validada, o ambiente da API tinha pytest/FastAPI, mas não OpenCV; o do motor tinha OpenCV/CUDA, mas não pytest. Não foi necessário instalar ou atualizar pacotes. A suíte integrada de 52 casos foi executada pelo Python do motor com os pacotes da API adicionados somente ao processo de teste:
+Na máquina validada, o ambiente da API tinha pytest/FastAPI, mas não OpenCV; o do motor tinha OpenCV/CUDA, mas não pytest. Não foi necessário instalar ou atualizar pacotes. A suíte integrada de 61 casos foi executada pelo Python do motor com os pacotes da API adicionados somente ao processo de teste:
 
 ```powershell
 $testPathBefore = $env:PYTHONPATH
