@@ -63,6 +63,14 @@ class Geo3D:
         self.R = U @ Vt
         self.t = lam * h3
         self.C = -self.R.T @ self.t                                          # centro da camera no mundo do chao
+        # Verify the recovered rigid pose against all supplied reference corners.
+        # Orthonormalizing an inconsistent K/H can leave tens of pixels of error;
+        # that geometry must not silently recalibrate a physical cable length.
+        reference_world = np.column_stack([mundo, np.zeros(len(mundo))])
+        reference_camera = reference_world @ self.R.T + self.t
+        projected = reference_camera @ self.K.T
+        projected = projected[:, :2] / projected[:, 2:3]
+        self.reprojection_error_px = float(np.sqrt(np.mean(np.sum((projected - np.asarray(ref_quad)) ** 2, axis=1))))
         self.s = 1.0 if self.C[2] > 0 else -1.0                              # sinal: "para cima" no mundo do chao
         self.altura_camera_m = abs(self.C[2])
         self.k_tam, self.w_ema = None, None
@@ -267,9 +275,11 @@ class AlturaGancho:
     Sem S plausivel o gancho fica DESLIGADO (ok=False) e vale o prumo.
     Limites: o balanco desloca o gancho na horizontal (~100 px) sem enviesar z; um FOV errado enviesa (ver FOV_M_POR_GRAU)."""
 
-    def __init__(self, g3, S0, z0, altura_ponte=None, hmax=8.0, passo=0.02, tau=0.4, vmax=1.0, resid_max=80.0, sigma_px=3.0,
+    def __init__(self, g3, S0, z0, altura_ponte=None, hmax=8.0, passo=0.02, tau=0.8, vmax=1.0, resid_max=80.0, sigma_px=3.0,
                  s_min=0.3, s_max=4.0, folga_ponte=0.3, recal=True, recal_z_extra=0.5, recal_desvio=0.1, recal_min=3, recal_tol=0.3):
         self.g3, self.z0, self.vmax, self.tau, self.resid_max, self.sigma_px = g3, float(z0), vmax, tau, resid_max, sigma_px
+        residual_pose = getattr(g3, "reprojection_error_px", float("inf"))
+        self.recal_bloqueio = ("reprojecao_inconsistente" if not math.isfinite(residual_pose) or residual_pose > 3.0 * sigma_px else None)
         self.Hp, self.s_lim, self.folga, self.recal = altura_ponte, (s_min, s_max), folga_ponte, recal
         self.recal_z, self.recal_dev, self.recal_n, self.recal_tol = recal_z_extra, recal_desvio, recal_min, recal_tol
         self.versao = 0                                       # sobe quando S muda (a fusao solta a trava de 'suspeito')
@@ -291,7 +301,7 @@ class AlturaGancho:
     def _recalibrar(self, cx, cy, hook_px, z_prumo, prumo_ok):
         """S_i = altura do gancho - altura do CENTRO DA CARGA, as duas pelo mesmo prumo e SEM filtro: o atraso do z_prumo suavizado
         (que enviesava S durante o icamento) some. So vale com o prumo valido (carga nao andou de lado) e o cabo vertical."""
-        if self.travado or not self.recal or not prumo_ok or z_prumo is None:
+        if self.travado or not self.recal or self.recal_bloqueio or not prumo_ok or z_prumo is None:
             return
         if z_prumo > self.z0 + self.recal_z:                 # passou do inicio do icamento sem aceitar: mantem o que tem
             self._amostras = []
@@ -312,6 +322,9 @@ class AlturaGancho:
                 # ou diferente > recal_tol: cabo frouxo na calibracao). Trocar sempre piorou o caso de FOV certo (0,16 -> 0,21 m).
                 if self.S is None or abs(S - self.S) > self.recal_tol:
                     self.S, self.S_origem = S, "icamento"
+                    # A new cable model invalidates the previous height/velocity state.
+                    # Fusion still applies its output-rate limit across this transition.
+                    self.t_prev, self.vz = None, 0.0
                     self.versao += 1
 
     def atualizar(self, t, cx, cy, hook_px, icada, z_prumo=None, prumo_ok=False):

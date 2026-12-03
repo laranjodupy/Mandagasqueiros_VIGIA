@@ -235,6 +235,8 @@ def main():
                                 tau=TAU_ALTURA_GANCHO_S, vmax=V_ICAMENTO_MAX_MS, resid_max=GANCHO_RESIDUO_MAX_PX,
                                 s_min=S_MIN_M, s_max=S_MAX_M, folga_ponte=S_FOLGA_PONTE_M, recal_z_extra=S_RECAL_Z_EXTRA_M,
                                 recal_desvio=S_RECAL_DESVIO_MAX_M, recal_min=S_RECAL_MIN_AMOSTRAS)
+        if ag.recal_bloqueio:
+            print(f"[3D] RECALIBRACAO S BLOQUEADA: reprojecao {g3_.reprojection_error_px:.2f} px; verificar FOV, lente e referencia fisica. Sem garantia de precisao.")
         fu = geo3d.FusaoAltura(LIM_DIVERGENCIA_ALTURA_M, GANCHO_DIVERGENCIA_REJEITA_M, PESO_GANCHO_CONSENSO,
                                GANCHO_HISTERESE_N, V_SAIDA_ALTURA_MS)
         return ag, fu

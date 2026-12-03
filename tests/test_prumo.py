@@ -23,7 +23,7 @@ def test_prumo_manual_permanece_o_mesimo_pixel_apos_reancoragem():
 
     icada.hist = [(0.0, 1.0, 1.0, 0.4), (0.2, 1.0, 1.0, 0.4), (0.4, 1.0, 1.0, 0.4),
                   (0.6, 1.0, 1.0, 0.4), (0.8, 1.0, 1.0, 0.4), (1.0, 1.0, 1.0, 0.4)]
-    icada.on, reancorou = icada.atualizar(1.1, 500.0, 300.0, 300.0, 150.0, z_cg=0.0, pos_chao=(1.0, 1.0))
+    icada.on, reancorou = icada.atualizar(1.1, 500.0, 300.0, 300.0, 150.0, z_cg=0.4, pos_chao=(1.0, 1.0))
 
     assert reancorou
     assert icada.prumo_px == [300.0, 400.0]

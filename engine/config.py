@@ -11,7 +11,7 @@ LIM_CONSENSO_M = 0.35                  # acima disto as estimativas discordam ->
 # Altura pelo GANCHO: o cabo tem comprimento conhecido (S), entao a separacao gancho<->carga na imagem diz a profundidade.
 # Nao se confunde quando a carga se aproxima da camera (o prumo fixo se confunde: la descer e aproximar sao o mesmo movimento no pixel).
 V_ICAMENTO_MAX_MS = 1.0                 # a altura nao muda mais rapido que um icamento real (m/s)
-TAU_ALTURA_GANCHO_S = 0.4               # suavizacao da altura medida pelo gancho
+TAU_ALTURA_GANCHO_S = 0.8               # suavizacao da altura medida pelo gancho
 PESO_GANCHO_CONSENSO = 0.5              # peso do gancho na media com o prumo quando concordam
 LIM_DIVERGENCIA_ALTURA_M = 0.30         # gancho x prumo discordam acima disto: confia no gancho e alarga a zona conservadora
 # --- guardas do gancho (ver prova_correcoes.py) ---

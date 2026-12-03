@@ -3,7 +3,7 @@
 A regra de pixels sozinha nunca desliga quando a carga e depositada em outro ponto (compara com a posicao INICIAL): a zona vermelha
 ficava ligada em volta de uma carga ja no chao (zona fantasma, reproduzida de ponta a ponta no sintetico: alerta em 30-31 s).
 Aqui, alem da regra de pixels, o icada DESLIGA quando a altura medida e baixa e a carga esta parada por ~1 s, e o ponto de repouso
-(c0 e prumo) passa a ser o NOVO, para o proximo icamento poder ligar de novo.
+(c0 e referencia de apoio, preservando o prumo manual) passa a ser o NOVO, para o proximo icamento poder ligar de novo.
 """
 import math
 import numpy as np
@@ -14,6 +14,8 @@ class Icada:
     def __init__(self, prumo_px, c0, bbox_base_y, largura_m, tem_prumo=True, ja_icada=False):
         self.prumo_px, self.c0, self.tem_prumo, self.ja, self.largura_m = list(prumo_px), tuple(c0), tem_prumo, ja_icada, largura_m
         self.off_y = float(prumo_px[1]) - float(bbox_base_y)    # distancia clique-do-prumo x base da caixa (preservada ao reancorar)
+        self.base_hist = []
+        self.base_apoio_y = None  # referencia de repouso separada do prumo manual calibrado
         self.on = bool(ja_icada)
         self.hist = []
 
@@ -21,12 +23,12 @@ class Icada:
         """Velocidade 3D (m/s) por JANELA de ~APOIO_TEMPO_S: media das 3 primeiras x 3 ultimas amostras. A velocidade instantanea de
         um pixel com 3 px de ruido da 0,2-0,5 m/s com a carga PARADA (0,03-0,04 m/s na janela), acima do limite de apoio."""
         self.hist.append((t, pos[0], pos[1], z))
-        while self.hist and t - self.hist[0][0] > 1.5 * APOIO_TEMPO_S:
+        while len(self.hist) > 1 and t - self.hist[1][0] >= APOIO_TEMPO_S:
             self.hist.pop(0)
         if len(self.hist) < 6 or t - self.hist[0][0] < APOIO_TEMPO_S:
             return None
         h = np.array(self.hist)
-        a, b = h[:3, 1:3].mean(0), h[-3:, 1:3].mean(0)
+        a, b = h[:3, 1:4].mean(0), h[-3:, 1:4].mean(0)
         dt = h[-3:, 0].mean() - h[:3, 0].mean()
         return float(np.linalg.norm(b - a) / max(dt, 1e-6))
 
@@ -35,7 +37,7 @@ class Icada:
         if self.ja:
             self.on = True
             return True, False
-        elev = self.prumo_px[1] - by2
+        elev = (self.prumo_px[1] if self.base_apoio_y is None else self.base_apoio_y) - by2
         desloc = math.hypot(cx - self.c0[0], cy - self.c0[1])
         if self.tem_prumo:
             if not self.on and (elev > ICADA_LIGA_FRAC * lh or desloc > 0.60 * lh):
@@ -45,11 +47,14 @@ class Icada:
         elif not self.on and desloc > ICADA_LIGA_FRAC * lh:
             self.on = True
         if not self.on or z_cg is None or pos_chao is None:
-            self.hist = []
+            self.hist, self.base_hist = [], []
             return self.on, False
+        self.base_hist.append((t, by2))
+        self.base_hist = [(ts, y) for ts, y in self.base_hist if t - ts <= APOIO_TEMPO_S]
         v3 = self._janela(t, pos_chao, z_cg)
         if v3 is not None and v3 < APOIO_VEL_MS and z_cg < APOIO_Z_EXTRA_M + 0.5 * self.largura_m:
             self.on, self.hist = False, []                      # a janela ja garante APOIO_TEMPO_S de carga parada e baixa
+            self.base_apoio_y = float(np.median([y for _, y in self.base_hist]))  # repouso robusto a um pixel ruidoso
             self.c0 = (cx, cy)                                  # novo ponto de repouso lateral
             if not self.tem_prumo:
                 self.prumo_px = [cx, by2 + self.off_y]          # fallback antigo: sem clique, acompanha a carga
