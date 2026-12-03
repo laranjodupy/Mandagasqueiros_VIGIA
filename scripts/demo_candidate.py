@@ -37,7 +37,7 @@ def main():
         if not isinstance(values,dict) or set(values)-allowed:p.error('private JSON contains unsupported names')
         env.update(values)
     env.update(VIGIA_BACKEND_URL='http://127.0.0.1:8027/api/v1',VIGIA_ALLOW_LOCAL_HTTP='1',VIGIA_TUNNEL_USER='local-candidate',VIGIA_TUNNEL_PASSWORD=secrets.token_urlsafe(32),VIGIA_SESSION_SECRET=secrets.token_urlsafe(48),VIGIA_APP_ORIGIN='http://localhost:3177')
-    env.pop('VIGIA_PUBLIC_DEMO_RUN',None)
+    env['VIGIA_PUBLIC_DEMO_RUN']=''  # prevent .env.local from restoring an old public binding
     children=[]
     try:
         children.append(subprocess.Popen([a.api_python,'-m','uvicorn','app.main:app','--host','127.0.0.1','--port','8027'],cwd=ROOT,env=env))

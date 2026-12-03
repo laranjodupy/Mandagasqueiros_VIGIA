@@ -10,7 +10,7 @@ const report=path.resolve(process.env.VIGIA_TEST_REPORT_DIR??'../reports/etapa3-
 await mkdir(report,{recursive:true});
 const port=Number(process.env.VIGIA_TEST_PORT??'3100');
 assert.ok(Number.isInteger(port)&&port>1023&&port<65536);
-const backend='http://127.0.0.1:8000/api/v1', origin='http://127.0.0.1:'+port;
+const backend=process.env.VIGIA_TEST_BACKEND??'http://127.0.0.1:8000/api/v1', origin='http://127.0.0.1:'+port;
 const remote=async(p:string)=>{const r=await fetch(backend+'/'+p);assert.equal(r.status,200);return r.json();};
 const runs=await remote('runs');
 const run=runs.find((r:{camera_id:string})=>r.camera_id==='etapa1-repeat-2')??runs.find((r:{source_mode:string;finished_at:string})=>r.source_mode==='video'&&r.finished_at);
@@ -54,7 +54,7 @@ try {
     assert.ok(!JSON.stringify(body).includes(canaries.password));
     if(name==='status')assert.equal(body.state,'finished');
     if(name==='alerts'){assert.equal(body.items.length,alerts.length);assert.equal(body.nextOffset,alerts.length);}
-    if(name==='metrics')assert.equal(body.metrics.frames,960);
+    if(name==='metrics'){const actual=await remote('metrics'+q);assert.equal(body.metrics.frames,actual.metrics.frames);}
   }
   const workerStatus=await(await check('worker scoped status','/api/vigia/status'+q,200,'worker')).json();assert.equal('alerts_count' in workerStatus,false);
   const workerTelemetry=await(await check('worker finished not evaluable','/api/vigia/telemetry'+q,200,'worker')).json();assert.equal(workerTelemetry.personal_assessment,'not_evaluable');assert.equal('vision' in workerTelemetry,false);

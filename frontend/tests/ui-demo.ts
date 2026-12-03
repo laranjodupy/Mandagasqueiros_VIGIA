@@ -7,7 +7,7 @@ import {readFile,writeFile,unlink,access,mkdir} from 'node:fs/promises';
 import path from 'node:path';
 import {hashPassword} from '../lib/passwords';
 import {assignments,assignment,RID,OTHER,event,makeLatest,makeStatus,redisModel,run} from './demo-fixture';
-const report=path.resolve('../reports/etapa5-local/fixture'),privateFile=path.resolve('.env.ui-test-credentials.json');
+const report=path.resolve(process.env.VIGIA_TEST_REPORT_DIR??'../reports/etapa5-local/fixture'),privateFile=path.resolve('.env.ui-test-credentials.json');
 await mkdir(report,{recursive:true});
 try{await access(privateFile);throw Error('private_test_file_exists');}catch(e){if((e as NodeJS.ErrnoException).code!=='ENOENT')throw e;}
 let busy=false;try{await fetch('http://localhost:3150');busy=true;}catch{}if(busy)throw Error('fixture_port_busy');

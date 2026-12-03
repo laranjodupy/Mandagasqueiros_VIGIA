@@ -9,7 +9,7 @@ import path from 'node:path';
 import { hashPassword } from '../lib/passwords';
 import { assignments, RID, OTHER, EID, run, event, makeStatus, makeLatest, redisModel } from './demo-fixture';
 
-const report=path.resolve('../reports/etapa4-local/http-auth');await mkdir(report,{recursive:true});
+const report=path.resolve(process.env.VIGIA_TEST_REPORT_DIR??'../reports/etapa4-local/http-auth');await mkdir(report,{recursive:true});
 const port=3140,origin='http://127.0.0.1:'+port;
 let occupied=false;try{await fetch(origin);occupied=true;}catch{}
 assert.equal(occupied,false,'Port 3140 must be free');
@@ -52,7 +52,7 @@ const q='?run_id='+RID;
 try {
   let ready=false;for(let i=0;i<100;i++){try{if((await fetch(origin)).ok){ready=true;break;}}catch{}await new Promise(r=>setTimeout(r,100));}
   assert.ok(ready,'Next did not start');
-  const html=await(await check('login page','/',200)).text();assert.ok(html.includes('type="password"')&&html.includes('autoComplete="current-password"')&&html.includes('method="post"'));
+  const html=await(await check('login page','/operacao',200)).text();assert.ok(html.includes('type="password"')&&html.includes('autoComplete="current-password"')&&html.includes('method="post"'));
   await check('no session','/api/vigia/runs',401);
   await check('cross origin blocked','/api/auth/login',403,undefined,post({username:'sup',password:passwords.sup},{Origin:'https://evil.invalid'}));
   const a=await check('unknown account','/api/auth/login',401,undefined,post({username:'unknown',password:passwords.sup}));

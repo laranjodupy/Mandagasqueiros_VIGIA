@@ -23,6 +23,6 @@ export async function publicDemo(request:Request):Promise<Response>{
     const f=latest.telemetry.frame,known=f.vision.load.status==='tracking'&&f.risk.risk.status!=='indeterminate';
     // Deliberate minimum: no people, IDs, coordinates, snapshots, grants, camera URL or clips.
     return json({kind:'synthetic',state:'receiving',current:true,frame_id:f.frame_id,source_time_ms:f.timestamp_ms,
-      assessment:known?f.risk.risk.level:'none',evaluable:known,observed_at:new Date().toISOString()});
+      source_received_at:latest.telemetry.received_at,assessment:known?f.risk.risk.level:'none',evaluable:known,observed_at:new Date().toISOString()});
   }catch(error){return failure(error);}
 }

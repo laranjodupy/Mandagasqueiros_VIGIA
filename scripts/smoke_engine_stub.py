@@ -24,8 +24,8 @@ class Array:
 
 class Boxes:
     def __init__(self):
-        # Pessoa virtual com pé sobre o prumo da calibração ine.mp4.
-        self.xyxy = Array([[218, 88, 238, 176]])
+        # Coordenadas no crop do deck (origem 383,506); pé global em (960,687).
+        self.xyxy = Array([[557, 34, 597, 181]])
         self.id = Array([3])
         self.conf = Array([.95])
     def __len__(self): return 1
@@ -45,13 +45,14 @@ def main():
     # Nome inequívoco para não confundir essa execução com uma avaliação de IA real.
     class TestPublisher(Publisher):
         def __init__(self, *args, **kwargs):
-            super().__init__(*args, source_mode='simulation', **kwargs)
+            kwargs['source_mode'] = 'simulation'
+            super().__init__(*args, **kwargs)
     pipeline.Publisher = TestPublisher
     with tempfile.TemporaryDirectory(prefix='vigia_smoke_') as directory:
         out = Path(directory)
-        (out/'ine_calib.json').write_bytes((ROOT/'saida/ine_calib.json').read_bytes())
-        sys.argv = ['smoke_engine_stub', '--video', 'ine.mp4', '--device', 'cpu', '--saida', directory,
-                    '--reusar-calib', '--headless', '--max-frames', '38', '--dump', '--ja-icada', '--sem-3d',
+        (out/'sintetico_5_calib.json').write_bytes((ROOT/'saida_sint5/sintetico_5_calib.json').read_bytes())
+        sys.argv = ['smoke_engine_stub', '--video', 'sintetico_5.mp4', '--device', 'cpu', '--saida', directory,
+                    '--largura-carga', '0.6', '--reusar-calib', '--headless', '--max-frames', '38', '--dump', '--ja-icada', '--sem-3d',
                     '--api-url', url, '--camera-id', 'smoke-stub']
         pipeline.main()
     def get(path):
