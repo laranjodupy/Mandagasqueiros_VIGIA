@@ -1,0 +1,41 @@
+{
+  "gerado_em": "2026-12-03T03:12:45+00:00",
+  "itens": [
+    {
+      "rotulo": "Erro de altura no transporte",
+      "valor": "0,076 m",
+      "detalhe": "Aceite ≤ 0,15 m · vídeo sintético 75°.",
+      "aceito": true
+    },
+    {
+      "rotulo": "Pátio · alerta",
+      "valor": "1 alerta",
+      "detalhe": "Em 14,1 s, dentro do evento real (13,9–19,6 s).",
+      "aceito": true
+    },
+    {
+      "rotulo": "Pátio · pós-pouso",
+      "valor": "0 alertas",
+      "detalhe": "Nenhuma zona fantasma após 28 s no run de 75°.",
+      "aceito": true
+    },
+    {
+      "rotulo": "Offshore · corrida validada",
+      "valor": "0 alertas",
+      "detalhe": "1080 frames processados com prumo manual válido; nenhuma intrusão registrada.",
+      "aceito": true
+    },
+    {
+      "rotulo": "FOV não calibrado",
+      "valor": "conservador",
+      "detalhe": "Gancho na sombra: altura pelo prumo e faixa amarela maior.",
+      "aceito": true
+    },
+    {
+      "rotulo": "Carga perdida",
+      "valor": "cinza",
+      "detalhe": "Estado indeterminate; o site nunca mostra verde sem avaliação.",
+      "aceito": true
+    }
+  ]
+}

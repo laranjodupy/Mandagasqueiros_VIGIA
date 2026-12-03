@@ -1,8 +1,13 @@
 {
-  "video": "C:/Users/vinic/Downloads/sintetico_2.mp4",
-  "modelo": "yolo26n.pt",
-  "imgsz": "480",
+  "video": "C:/Users/vinic/Downloads/Mandagasqueiros_VIGIA/web/public/media/cam-offshore.mp4",
+  "modelo": "yolo26s.pt",
+  "imgsz": "640",
   "device": "auto",
+  "fonte_modo": "Arquivo",
+  "calib_nome": "",
+  "resolucao": "",
+  "fps_alvo": "",
+  "backend_camera": "auto",
   "ref_w": "4.0",
   "ref_h": "6.0",
   "larg": "0.6",
@@ -15,7 +20,7 @@
     "grade": false,
     "mov": false,
     "icada": false,
-    "dump": false,
+    "dump": true,
     "cliente": true
   }
 }

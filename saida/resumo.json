@@ -1,16 +1,37 @@
 {
-  "video": "ine.mp4",
-  "frames": 364,
+  "video": "cam-offshore.mp4",
+  "frames": 1080,
   "alertas_criticos": 0,
-  "fps_medio": 4.9,
+  "fps_medio": 7.3,
   "pct_indeterminado": 0.0,
   "pct_aproximado": 0.0,
-  "angulo_max_observado_deg": 5.9,
+  "angulo_max_observado_deg": 8.9,
   "cobertura_balanco_pct": 100.0,
-  "escala_px_por_m": 27.3,
+  "escala_px_por_m": 70.0,
   "escala_fonte": "homography_local_scale",
-  "modelo": "yolo26x.pt",
-  "imgsz": 928,
-  "largura_carga_m": 1.5,
-  "video_processado": "C:\\Users\\vinic\\OneDrive\\\u00c1rea de Trabalho\\Projector\\saida\\ine_processado.mp4"
+  "modelo": "yolo26s.pt",
+  "imgsz": 640,
+  "largura_carga_m": 0.6,
+  "profundidade": {
+    "metodo": "prumo+escala",
+    "pct_fusao_escala": 70.8,
+    "pct_prumo_congelado": 0.0,
+    "pct_escala_descartada": 0.2,
+    "erro_altura_admitido_m": 0.1,
+    "erro_altura_medio_m": 0.1,
+    "pct_altura_por_gancho": 0.0
+  },
+  "fov": {
+    "graus": 70.0,
+    "fonte": "manual",
+    "calibrado": false,
+    "incerteza_graus": 10.0,
+    "aviso": "FOV NAO CALIBRADO (70 graus, valor informado/padrao; sem tabuleiro nem confirmacao). Delimitacao aproximada e conservadora: pode gerar alarmes adicionais e NAO garante cobertura integral da area de risco.",
+    "nota": null,
+    "foco_diverge_pct": 121.2
+  },
+  "zona_conservadora": {
+    "margem_media_m": 1.04,
+    "margem_max_m": 1.5
+  }
 }
