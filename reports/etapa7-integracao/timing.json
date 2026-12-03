@@ -1,0 +1,40 @@
+{
+  "environment": "Windows Chrome desktop, localhost:3177; same PC clocks; synthetic recorded telemetry HTTP fixture; not cellphone or YOLO latency",
+  "polling_delay": {
+    "unit": "ms",
+    "n": 11,
+    "median": 1545.345947265625,
+    "p95": 2494.923095703125,
+    "min": 133.030029296875,
+    "max": 2494.923095703125,
+    "method": "API telemetry received_at to Next response observed_at; includes sampling phase and upstream fetch; 2500ms polling after completion"
+  },
+  "api_to_browser_signal": {
+    "unit": "ms",
+    "n": 11,
+    "median": 1547.345947265625,
+    "p95": 2496.923095703125,
+    "min": 134.030029296875,
+    "max": 2496.923095703125,
+    "method": "API ingress received_at to Chrome useLayoutEffect timestamp of rendered signal; distinct observed frame IDs"
+  },
+  "response_to_render": {
+    "unit": "ms",
+    "n": 11,
+    "median": 2.0,
+    "p95": 2.0,
+    "min": 1.0,
+    "max": 2.0,
+    "method": "Next observed_at to Chrome layout effect; local network + commit; not precise paint/display photon timing"
+  },
+  "external_rtt": {
+    "status": "BLOCKED",
+    "n": 0,
+    "reason": "no active authorized tunnel; old Stage6 samples not reused as candidate proof"
+  },
+  "physical_cellphone_signal": {
+    "status": "BLOCKED",
+    "n": 0,
+    "reason": "operator/device required"
+  }
+}

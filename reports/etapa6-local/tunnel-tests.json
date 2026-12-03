@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "provider": "ngrok",
+  "domain": "linguist-irritant-subpar.ngrok-free.dev",
+  "architecture": "HTTPS ngrok Basic + GET-only policy -> loopback ingress 8016 -> unchanged API 8014",
+  "checks": [
+    {
+      "name": "unauthenticated_get",
+      "status": 401,
+      "rtt_including_body_ms": 255.99,
+      "bytes": 16,
+      "ingress_denial": false
+    },
+    {
+      "name": "wrong_basic",
+      "status": 401,
+      "rtt_including_body_ms": 178.25,
+      "bytes": 16,
+      "ingress_denial": false
+    },
+    {
+      "name": "authenticated_get",
+      "status": 200,
+      "rtt_including_body_ms": 131.61,
+      "bytes": 37,
+      "ingress_denial": false
+    },
+    {
+      "name": "authenticated_post",
+      "status": 403,
+      "rtt_including_body_ms": 58.55,
+      "bytes": 0,
+      "ingress_denial": false
+    },
+    {
+      "name": "denied_PUT",
+      "status": 403,
+      "rtt_including_body_ms": 60,
+      "bytes": 0,
+      "ingress_denial": false
+    },
+    {
+      "name": "denied_PATCH",
+      "status": 403,
+      "rtt_including_body_ms": 58.11,
+      "bytes": 0,
+      "ingress_denial": false
+    },
+    {
+      "name": "denied_DELETE",
+      "status": 403,
+      "rtt_including_body_ms": 59.25,
+      "bytes": 0,
+      "ingress_denial": false
+    },
+    {
+      "name": "denied_OPTIONS",
+      "status": 403,
+      "rtt_including_body_ms": 57.84,
+      "bytes": 0,
+      "ingress_denial": false
+    },
+    {
+      "name": "denied_HEAD",
+      "status": 403,
+      "rtt_including_body_ms": 60.45,
+      "bytes": 0,
+      "ingress_denial": false
+    },
+    {
+      "name": "health_rtt_0",
+      "status": 200,
+      "rtt_including_body_ms": 119.78,
+      "bytes": 37,
+      "ingress_denial": false
+    },
+    {
+      "name": "health_rtt_1",
+      "status": 200,
+      "rtt_including_body_ms": 248.42,
+      "bytes": 37,
+      "ingress_denial": false
+    },
+    {
+      "name": "health_rtt_2",
+      "status": 200,
+      "rtt_including_body_ms": 119.01,
+      "bytes": 37,
+      "ingress_denial": false
+    },
+    {
+      "name": "health_rtt_3",
+      "status": 200,
+      "rtt_including_body_ms": 121.95,
+      "bytes": 37,
+      "ingress_denial": false
+    },
+    {
+      "name": "health_rtt_4",
+      "status": 200,
+      "rtt_including_body_ms": 118.85,
+      "bytes": 37,
+      "ingress_denial": false
+    },
+    {
+      "name": "health_rtt_5",
+      "status": 200,
+      "rtt_including_body_ms": 121.13,
+      "bytes": 37,
+      "ingress_denial": false
+    },
+    {
+      "name": "health_rtt_6",
+      "status": 200,
+      "rtt_including_body_ms": 118.96,
+      "bytes": 37,
+      "ingress_denial": false
+    },
+    {
+      "name": "health_rtt_7",
+      "status": 200,
+      "rtt_including_body_ms": 121.42,
+      "bytes": 37,
+      "ingress_denial": false
+    },
+    {
+      "name": "historical_clip_download",
+      "status": 200,
+      "rtt_including_body_ms": 1108,
+      "bytes": 2002343,
+      "ingress_denial": false
+    }
+  ],
+  "post_probe_marker": "etapa6-efb4f01c-1d24-40dd-85df-a4b7821fa9db",
+  "local_ingress_non_gets": 0,
+  "api_log_marker_found": false,
+  "api_logs_read": true,
+  "clip": {
+    "status": "download PASS; playback not inferred",
+    "bytes": 2002343,
+    "sha256": "5544ad5a5e801bf945d2dcba09dbfc8483475d9d3eb393f0cde2c52414b6d95f",
+    "http_status": 200
+  },
+  "rtt": {
+    "samples": 8,
+    "min_ms": 118.85,
+    "median_ms": 120.455,
+    "max_ms": 248.42,
+    "meaning": "external HTTPS health round trip including body; not FPS or inference latency"
+  }
+}

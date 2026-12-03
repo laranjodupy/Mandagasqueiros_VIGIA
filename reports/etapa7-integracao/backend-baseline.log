@@ -1,0 +1,35 @@
+
+=================================== ERRORS ====================================
+____________________ ERROR collecting tests/test_prumo.py _____________________
+ImportError while importing test module 'C:\Users\iath\Downloads\OrquestradorHackIA\Hack.IA++\VIGIA-etapa7\tests\test_prumo.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_prumo.py:4: in <module>
+    from engine.geo3d import Geo3D
+engine\geo3d.py:16: in <module>
+    import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+____________________ ERROR collecting tests/test_source.py ____________________
+ImportError while importing test module 'C:\Users\iath\Downloads\OrquestradorHackIA\Hack.IA++\VIGIA-etapa7\tests\test_source.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_source.py:4: in <module>
+    import cv2
+E   ModuleNotFoundError: No module named 'cv2'
+============================== warnings summary ===============================
+..\Mandagasqueiros_VIGIA\.venv-api\Lib\site-packages\starlette\testclient.py:45
+  C:\Users\iath\Downloads\OrquestradorHackIA\Hack.IA++\Mandagasqueiros_VIGIA\.venv-api\Lib\site-packages\starlette\testclient.py:45: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+ERROR tests/test_prumo.py
+ERROR tests/test_source.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!
+1 warning, 2 errors in 2.47s

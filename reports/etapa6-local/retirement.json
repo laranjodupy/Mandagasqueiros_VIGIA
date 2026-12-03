@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "time": "2026-12-03T03:30:11.653Z",
+  "project": "vigia-demo-etapa6",
+  "actions": [
+    {
+      "action": "remove_production_variable_VIGIA_APP_ORIGIN",
+      "exit": 0
+    },
+    {
+      "action": "remove_production_variable_VIGIA_ASSIGNMENTS_JSON",
+      "exit": 0
+    },
+    {
+      "action": "remove_production_variable_VIGIA_AUTH_REDIS_TOKEN",
+      "exit": 0
+    },
+    {
+      "action": "remove_production_variable_VIGIA_AUTH_REDIS_URL",
+      "exit": 0
+    },
+    {
+      "action": "remove_production_variable_VIGIA_BACKEND_URL",
+      "exit": 0
+    },
+    {
+      "action": "remove_production_variable_VIGIA_DEMO_USERS_JSON",
+      "exit": 0
+    },
+    {
+      "action": "remove_production_variable_VIGIA_SESSION_SECRET",
+      "exit": 0
+    },
+    {
+      "action": "remove_production_variable_VIGIA_TUNNEL_PASSWORD",
+      "exit": 0
+    },
+    {
+      "action": "remove_production_variable_VIGIA_TUNNEL_USER",
+      "exit": 0
+    },
+    {
+      "action": "remove_test_deployment_dpl_2nGNXwvWdbQFnkTb5pkVn84h3sHg",
+      "exit": 0
+    },
+    {
+      "action": "remove_test_deployment_dpl_EqZeyvfUutqEZonBXiHeLKP36pVG",
+      "exit": 0
+    }
+  ],
+  "production_variables_removed": [
+    "VIGIA_APP_ORIGIN",
+    "VIGIA_ASSIGNMENTS_JSON",
+    "VIGIA_AUTH_REDIS_TOKEN",
+    "VIGIA_AUTH_REDIS_URL",
+    "VIGIA_BACKEND_URL",
+    "VIGIA_DEMO_USERS_JSON",
+    "VIGIA_SESSION_SECRET",
+    "VIGIA_TUNNEL_PASSWORD",
+    "VIGIA_TUNNEL_USER"
+  ],
+  "preview_untouched": true,
+  "deployments_removed": [
+    "dpl_2nGNXwvWdbQFnkTb5pkVn84h3sHg",
+    "dpl_EqZeyvfUutqEZonBXiHeLKP36pVG"
+  ],
+  "known_redis_keys": 16,
+  "known_redis_keys_deleted": 0,
+  "known_redis_keys_remaining": 0,
+  "unknown_browser_keys": "preserved; bounded by existing TTL of at most 3600 seconds",
+  "retired_origin_status": 404,
+  "api_process_preserved": 7212
+}

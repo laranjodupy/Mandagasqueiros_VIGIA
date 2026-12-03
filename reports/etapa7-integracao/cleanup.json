@@ -1,0 +1,14 @@
+{
+  "owned_api_pid": 10872,
+  "owned_api_stopped": true,
+  "original_worktree_preserved": true,
+  "original_services_not_stopped": true,
+  "external_tunnel_started": false,
+  "vercel_deployment_created": false,
+  "real_redis_test_keys_created": 0,
+  "candidate_browser_fixture_cleaned": true,
+  "quit_key_not_sent": true,
+  "native_run_finished_at_limit": 700,
+  "private_files_versioned": false,
+  "local_synthetic_evidence_preserved": true
+}

@@ -1,0 +1,958 @@
+{
+  "kind": "synthetic HTTP delivery fixture, no camera or new inference",
+  "run": {
+    "camera_id": "etapa7-synthetic-browser",
+    "source_mode": "video",
+    "run_id": "36b50f08-7e52-4a0f-b255-6b0f07a7850c",
+    "created_at": "2026-12-03T06:32:04.017964Z",
+    "finished_at": null
+  },
+  "ingress_checks": [
+    {
+      "name": "no credential",
+      "status": 401
+    },
+    {
+      "name": "authenticated read",
+      "status": 200
+    },
+    {
+      "name": "authenticated write",
+      "status": 403
+    }
+  ],
+  "ingress_audit": [
+    {
+      "time": "2026-12-03T06:32:04.069Z",
+      "method": "GET",
+      "path": "invalid",
+      "status": 401,
+      "forwarded": false
+    },
+    {
+      "time": "2026-12-03T06:32:04.077Z",
+      "method": "GET",
+      "path": "/api/v1/health",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:32:04.078Z",
+      "method": "POST",
+      "path": "invalid",
+      "status": 403,
+      "forwarded": false
+    },
+    {
+      "time": "2026-12-03T06:33:34.395Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:34.405Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:36.932Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:36.935Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:39.446Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:39.449Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:41.966Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:41.969Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:44.489Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:44.491Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:47.007Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:47.010Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:49.523Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:49.526Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:52.038Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:52.040Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:54.557Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:54.559Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:57.070Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:57.073Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:59.591Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:33:59.594Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:02.114Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:02.117Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:04.635Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:04.637Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:07.150Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:07.152Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:09.659Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:09.662Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:12.174Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:12.176Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:14.684Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:14.687Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:17.199Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:17.202Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:19.709Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:19.712Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:22.231Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:22.233Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:24.740Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:24.743Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:27.263Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:27.266Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:29.787Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:29.789Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:32.301Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:32.304Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:34.816Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:34.818Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:37.329Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:37.332Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:39.847Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:39.849Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:42.365Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:42.367Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:44.885Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:44.887Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:47.399Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:47.401Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:49.911Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:49.913Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:52.429Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:52.432Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:54.939Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:54.942Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:57.461Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:57.464Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:59.972Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:34:59.974Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:02.493Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:02.495Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:05.018Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:05.021Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:07.541Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:07.542Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:10.054Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:10.056Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:12.571Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:15.085Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:17.597Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:20.116Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:22.639Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:27.677Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:27.680Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:30.198Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:30.201Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:32.721Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:32.724Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:35.235Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:35.238Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:37.753Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:37.755Z",
+      "method": "GET",
+      "path": "/api/v1/telemetry/latest",
+      "status": 200,
+      "forwarded": true
+    },
+    {
+      "time": "2026-12-03T06:35:40.268Z",
+      "method": "GET",
+      "path": "/api/v1/status",
+      "status": 200,
+      "forwarded": true
+    }
+  ],
+  "sends": [
+    {
+      "frame_id": 0,
+      "received_at": "2026-12-03T06:32:04.088978Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 1,
+      "received_at": "2026-12-03T06:32:08.200266Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 2,
+      "received_at": "2026-12-03T06:32:12.209446Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 3,
+      "received_at": "2026-12-03T06:32:16.218353Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 4,
+      "received_at": "2026-12-03T06:32:20.330176Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 5,
+      "received_at": "2026-12-03T06:32:24.436876Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 6,
+      "received_at": "2026-12-03T06:32:28.550394Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 7,
+      "received_at": "2026-12-03T06:32:32.569711Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 8,
+      "received_at": "2026-12-03T06:32:36.582470Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 9,
+      "received_at": "2026-12-03T06:32:40.587175Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 10,
+      "received_at": "2026-12-03T06:32:44.601226Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 11,
+      "received_at": "2026-12-03T06:32:48.615940Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 12,
+      "received_at": "2026-12-03T06:32:52.623262Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 13,
+      "received_at": "2026-12-03T06:32:56.635666Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 14,
+      "received_at": "2026-12-03T06:33:00.741456Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 15,
+      "received_at": "2026-12-03T06:33:04.845173Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 16,
+      "received_at": "2026-12-03T06:33:08.959187Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 17,
+      "received_at": "2026-12-03T06:33:13.062168Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 18,
+      "received_at": "2026-12-03T06:33:17.164189Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 19,
+      "received_at": "2026-12-03T06:33:21.276949Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 20,
+      "received_at": "2026-12-03T06:33:25.376213Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 21,
+      "received_at": "2026-12-03T06:33:29.474408Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 22,
+      "received_at": "2026-12-03T06:33:33.589198Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 23,
+      "received_at": "2026-12-03T06:33:37.600214Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 24,
+      "received_at": "2026-12-03T06:33:41.712510Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 25,
+      "received_at": "2026-12-03T06:33:45.819723Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 26,
+      "received_at": "2026-12-03T06:33:49.933417Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 27,
+      "received_at": "2026-12-03T06:33:54.044758Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 28,
+      "received_at": "2026-12-03T06:33:58.048654Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 29,
+      "received_at": "2026-12-03T06:34:02.143077Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 30,
+      "received_at": "2026-12-03T06:34:06.162383Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 31,
+      "received_at": "2026-12-03T06:34:10.244452Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 32,
+      "received_at": "2026-12-03T06:34:14.254521Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 33,
+      "received_at": "2026-12-03T06:34:18.340734Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 34,
+      "received_at": "2026-12-03T06:34:22.452823Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 35,
+      "received_at": "2026-12-03T06:34:26.562851Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 36,
+      "received_at": "2026-12-03T06:34:30.674195Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 37,
+      "received_at": "2026-12-03T06:34:34.685970Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 38,
+      "received_at": "2026-12-03T06:34:38.702263Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 39,
+      "received_at": "2026-12-03T06:34:42.810062Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 40,
+      "received_at": "2026-12-03T06:34:46.823625Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 41,
+      "received_at": "2026-12-03T06:34:50.834283Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 42,
+      "received_at": "2026-12-03T06:34:54.840813Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 43,
+      "received_at": "2026-12-03T06:34:58.844764Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 44,
+      "received_at": "2026-12-03T06:35:02.937548Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 45,
+      "received_at": "2026-12-03T06:35:07.044193Z",
+      "state": "indeterminate"
+    },
+    {
+      "frame_id": 46,
+      "received_at": "2026-12-03T06:35:23.033433Z",
+      "state": "offline"
+    },
+    {
+      "frame_id": 47,
+      "received_at": "2026-12-03T06:35:27.039443Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 48,
+      "received_at": "2026-12-03T06:35:31.145900Z",
+      "state": "receiving"
+    },
+    {
+      "frame_id": 49,
+      "received_at": "2026-12-03T06:35:35.151982Z",
+      "state": "receiving"
+    }
+  ],
+  "cleaned": true
+}

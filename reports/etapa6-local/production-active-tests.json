@@ -1,0 +1,219 @@
+{
+  "status": "PASS",
+  "origin": "https://vigia-demo-etapa6.vercel.app",
+  "scope": "current real synthetic run",
+  "checks": [
+    {
+      "name": "no_session",
+      "status": 401,
+      "bytes": 28,
+      "rtt_ms": 622
+    },
+    {
+      "name": "login_supervisor-demo",
+      "status": 200,
+      "bytes": 22,
+      "rtt_ms": 895
+    },
+    {
+      "name": "session_supervisor-demo",
+      "status": 200,
+      "bytes": 42,
+      "rtt_ms": 481
+    },
+    {
+      "name": "runs_supervisor-demo",
+      "status": 200,
+      "bytes": 172,
+      "rtt_ms": 839
+    },
+    {
+      "name": "telemetry_supervisor-demo",
+      "status": 200,
+      "bytes": 3883,
+      "rtt_ms": 939
+    },
+    {
+      "name": "alerts_supervisor-demo",
+      "status": 200,
+      "bytes": 1354,
+      "rtt_ms": 1868
+    },
+    {
+      "name": "supervisor_clip",
+      "status": 200,
+      "bytes": 2003985,
+      "rtt_ms": 1818
+    },
+    {
+      "name": "clip_sha256",
+      "value": "e68436ef42628dcd5dda5e598406bbf4aed535f5631bf47028b8f6e0b87c9fca",
+      "decoded_playback_not_claimed": true
+    },
+    {
+      "name": "range_matching",
+      "status": 206,
+      "bytes": 128,
+      "rtt_ms": 931
+    },
+    {
+      "name": "range_divergent",
+      "status": 200,
+      "bytes": 2003985,
+      "rtt_ms": 1990
+    },
+    {
+      "name": "range_invalid",
+      "status": 400,
+      "bytes": 28,
+      "rtt_ms": 328
+    },
+    {
+      "name": "logout_supervisor-demo",
+      "status": 200,
+      "bytes": 23,
+      "rtt_ms": 319
+    },
+    {
+      "name": "revoked_copy_supervisor-demo",
+      "status": 401,
+      "bytes": 27,
+      "rtt_ms": 329
+    },
+    {
+      "name": "real_redis_revocation_supervisor-demo",
+      "ttl_s": 3599,
+      "cookie_secure": true,
+      "cookie_http_only": true,
+      "cookie_same_site": "Strict"
+    },
+    {
+      "name": "login_worker-a",
+      "status": 200,
+      "bytes": 22,
+      "rtt_ms": 473
+    },
+    {
+      "name": "session_worker-a",
+      "status": 200,
+      "bytes": 38,
+      "rtt_ms": 322
+    },
+    {
+      "name": "runs_worker-a",
+      "status": 200,
+      "bytes": 172,
+      "rtt_ms": 513
+    },
+    {
+      "name": "telemetry_worker-a",
+      "status": 200,
+      "bytes": 158,
+      "rtt_ms": 1220
+    },
+    {
+      "name": "alerts_worker-a",
+      "status": 200,
+      "bytes": 494,
+      "rtt_ms": 1253
+    },
+    {
+      "name": "deny_metrics_worker-a",
+      "status": 403,
+      "bytes": 21,
+      "rtt_ms": 333
+    },
+    {
+      "name": "deny_clips_worker-a",
+      "status": 403,
+      "bytes": 21,
+      "rtt_ms": 322
+    },
+    {
+      "name": "logout_worker-a",
+      "status": 200,
+      "bytes": 23,
+      "rtt_ms": 314
+    },
+    {
+      "name": "revoked_copy_worker-a",
+      "status": 401,
+      "bytes": 27,
+      "rtt_ms": 318
+    },
+    {
+      "name": "real_redis_revocation_worker-a",
+      "ttl_s": 3599,
+      "cookie_secure": true,
+      "cookie_http_only": true,
+      "cookie_same_site": "Strict"
+    },
+    {
+      "name": "login_worker-b",
+      "status": 200,
+      "bytes": 22,
+      "rtt_ms": 460
+    },
+    {
+      "name": "session_worker-b",
+      "status": 200,
+      "bytes": 38,
+      "rtt_ms": 320
+    },
+    {
+      "name": "runs_worker-b",
+      "status": 200,
+      "bytes": 172,
+      "rtt_ms": 516
+    },
+    {
+      "name": "telemetry_worker-b",
+      "status": 200,
+      "bytes": 158,
+      "rtt_ms": 1189
+    },
+    {
+      "name": "alerts_worker-b",
+      "status": 200,
+      "bytes": 268,
+      "rtt_ms": 1238
+    },
+    {
+      "name": "deny_metrics_worker-b",
+      "status": 403,
+      "bytes": 21,
+      "rtt_ms": 312
+    },
+    {
+      "name": "deny_clips_worker-b",
+      "status": 403,
+      "bytes": 21,
+      "rtt_ms": 318
+    },
+    {
+      "name": "logout_worker-b",
+      "status": 200,
+      "bytes": 23,
+      "rtt_ms": 321
+    },
+    {
+      "name": "revoked_copy_worker-b",
+      "status": 401,
+      "bytes": 27,
+      "rtt_ms": 323
+    },
+    {
+      "name": "real_redis_revocation_worker-b",
+      "ttl_s": 3599,
+      "cookie_secure": true,
+      "cookie_http_only": true,
+      "cookie_same_site": "Strict"
+    }
+  ],
+  "client_assets_scanned": 7,
+  "private_marker_hits": 0,
+  "backend_domain_hits_in_client": 0,
+  "normal_tls": true,
+  "private_known_key_registry": true,
+  "browser_logout_keys": "not extracted; leave revocation TTLs intact until safe retirement"
+}

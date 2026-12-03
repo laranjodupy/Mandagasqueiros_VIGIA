@@ -1,0 +1,11 @@
+INFO:     Started server process [6828]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8027 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56569 - "GET /api/v1/health HTTP/1.1" 200 OK
+Candidate: http://localhost:3177 ; protected: /operacao ; local only
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3177
+- Network:       http://127.0.0.1:3177
+✓ Ready in 264ms
+✓ Running next.config.ts took 53ms

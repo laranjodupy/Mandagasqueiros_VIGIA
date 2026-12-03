@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "kind": "real YOLO CUDA on synthetic file; separate unreachable loopback API; not production outage",
+  "frames": 40,
+  "exit": 0,
+  "wall_elapsed_s": 14.875,
+  "bounded_timeout_s": 50,
+  "local_summary_retained": true,
+  "http_delivery": "unavailable; loss expected and logged; no remote run claimed"
+}

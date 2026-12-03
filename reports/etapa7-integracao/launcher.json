@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "entry": "http://localhost:3177",
+  "mode": "public replay; private source unconfigured",
+  "ttl_s": 10,
+  "exit": 0,
+  "private_configuration_uploaded": false,
+  "api_and_next_owned_children_closed": true
+}

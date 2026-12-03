@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-03T03:46:32.3405519-03:00",
+  "vercel_cli": "68.3.0",
+  "provider_cli_identity": "Logged out",
+  "provider_authentication_env_names": [],
+  "ngrok_default_config_present": false,
+  "temporary_anonymous_upload": "AUTO_REVIEW_REJECTED_NOT_EXECUTED",
+  "reason": "Destino anonimo diferente do projeto previamente autorizado; consentimento especifico de egress exigido",
+  "safe_alternative": "Pacote local de 36 arquivos preparado; GitHub branch autorizada publicada; deployment autenticado depende do operador",
+  "production_variables_changed": 0,
+  "preview_variables_changed": 0,
+  "billing_changed": false,
+  "no_egress_after_rejection": true
+}

@@ -1,0 +1,71 @@
+{
+  "kind": "real Chrome DOM; synthetic recorded telemetry delivery fixture; loopback only; not cellphone",
+  "samples": [
+    {
+      "frame": 23,
+      "observed": "2026-12-03T06:33:39.450Z",
+      "received": "2026-12-03T06:33:37.600214Z",
+      "rendered": 1796279619452
+    },
+    {
+      "frame": 28,
+      "observed": "2026-12-03T06:33:59.594Z",
+      "received": "2026-12-03T06:33:58.048654Z",
+      "rendered": 1796279639596
+    },
+    {
+      "frame": 29,
+      "observed": "2026-12-03T06:34:04.638Z",
+      "received": "2026-12-03T06:34:02.143077Z",
+      "rendered": 1796279644640
+    },
+    {
+      "frame": 30,
+      "observed": "2026-12-03T06:34:07.153Z",
+      "received": "2026-12-03T06:34:06.162383Z",
+      "rendered": 1796279647154
+    },
+    {
+      "frame": 31,
+      "observed": "2026-12-03T06:34:12.177Z",
+      "received": "2026-12-03T06:34:10.244452Z",
+      "rendered": 1796279652179
+    },
+    {
+      "frame": 32,
+      "observed": "2026-12-03T06:34:14.687Z",
+      "received": "2026-12-03T06:34:14.254521Z",
+      "rendered": 1796279654689
+    },
+    {
+      "frame": 34,
+      "observed": "2026-12-03T06:34:24.743Z",
+      "received": "2026-12-03T06:34:22.452823Z",
+      "rendered": 1796279664745
+    },
+    {
+      "frame": 35,
+      "observed": "2026-12-03T06:34:27.266Z",
+      "received": "2026-12-03T06:34:26.562851Z",
+      "rendered": 1796279667268
+    },
+    {
+      "frame": 36,
+      "observed": "2026-12-03T06:34:32.304Z",
+      "received": "2026-12-03T06:34:30.674195Z",
+      "rendered": 1796279672306
+    },
+    {
+      "frame": 37,
+      "observed": "2026-12-03T06:34:34.819Z",
+      "received": "2026-12-03T06:34:34.685970Z",
+      "rendered": 1796279674820
+    },
+    {
+      "frame": 38,
+      "observed": "2026-12-03T06:34:39.849Z",
+      "received": "2026-12-03T06:34:38.702263Z",
+      "rendered": 1796279679851
+    }
+  ]
+}

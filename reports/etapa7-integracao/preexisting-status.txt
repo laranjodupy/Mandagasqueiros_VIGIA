@@ -1,0 +1,15 @@
+ M frontend/.env.example
+ M frontend/.gitignore
+ M reports/etapa4-associacao/console-20261202-df9bec20/api.log
+?? METRICAS_PITCH.md
+?? frontend/.vercelignore
+?? frontend/ETAPA6.md
+?? frontend/scripts/external-access.ts
+?? frontend/scripts/production-check.ts
+?? frontend/scripts/retire-external-demo.ts
+?? frontend/scripts/tunnel-guard.ts
+?? frontend/scripts/tunnel-policy.ts
+?? frontend/scripts/vercel-release.ts
+?? frontend/tests/tunnel.test.ts
+?? reports/etapa4-associacao/etapa6-e26a0670fa/
+?? reports/etapa6-local/

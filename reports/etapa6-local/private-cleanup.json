@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "private_copies_removed": true,
+  "synthetic_password_file_removed": true,
+  "temporary_cli_logged_out": true,
+  "staging_removed": true,
+  "original_env_local_preserved": true,
+  "tool_binaries_retained_ignored": true
+}

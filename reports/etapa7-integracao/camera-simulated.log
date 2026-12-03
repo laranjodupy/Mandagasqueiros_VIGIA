@@ -1,0 +1,52 @@
+[lente] correcao de distorcao reaplicada da calibracao salva
+[calibracao] horizonte da homografia em y=-383px (imagem 1080px); prumo y=687px; conves y de 507 a 960
+[calibracao] PRUMO MANUAL recebido: x=960.0px y=687.4px
+[processamento] CPU (forcado)
+[fov] 75 graus (confirmado), incerteza +-2.0 | diagnostico: foco da lente x homografia 0.0% (nao entra na incerteza)
+[fov] --fov IGNORADO: o calib tem lente e ela define o foco (remova a lente do calib para usar --fov)
+[3D] altura da carga: prumo + gancho (S=1.60 m da calibracao; recalibra no icamento)
+[3D] foco 1251px (lente) | camera a 7.5 m do piso | FOV horizontal 75 graus | altura da carga por prumo (escala so por consenso) | escala calibrada k=1.23 m | gancho a 1.60 m do centro da carga | ponte NAO informada: cabo = 4 m
+Rodando. Q sai | ESPACO pausa | R remarca | 1/2/3 altura da carga | G grade 2 m | H oculta/mostra info tecnica | F tela cheia
+[api] RUN_ID=8a044b63-7864-4157-b2b4-55b7736b9958
+[fonte] SEM IMAGEM ha 2.1s; tentando reconectar...
+[fonte] imagem restabelecida apos 6.0s
+
+=== RESUMO ===
+{
+  "video": "sintetico_5.mp4",
+  "frames": 70,
+  "alertas_criticos": 0,
+  "fps_medio": 11.5,
+  "pct_indeterminado": 0.0,
+  "pct_aproximado": 0.0,
+  "angulo_max_observado_deg": 3.9,
+  "cobertura_balanco_pct": 100.0,
+  "escala_px_por_m": 85.7,
+  "escala_fonte": "homography_human_scale",
+  "modelo": "yolo26n.pt",
+  "imgsz": 928,
+  "largura_carga_m": 1.2,
+  "profundidade": {
+    "metodo": "prumo+escala",
+    "pct_fusao_escala": 0.0,
+    "pct_prumo_congelado": 0.0,
+    "pct_escala_descartada": 30.0,
+    "erro_altura_admitido_m": 0.1,
+    "erro_altura_medio_m": 0.1,
+    "pct_altura_por_gancho": 21.4
+  },
+  "fov": {
+    "graus": 75.0,
+    "fonte": "confirmado",
+    "calibrado": true,
+    "incerteza_graus": 2.0,
+    "aviso": null,
+    "nota": null,
+    "foco_diverge_pct": 0.0
+  },
+  "zona_conservadora": {
+    "margem_media_m": 0.33,
+    "margem_max_m": 1.49
+  }
+}
+[api] alertas entregues=0; frames substituidos=0; erros=0

@@ -1,0 +1,15 @@
+{
+  "kind": "real Chrome on loopback; states driven by recorded synthetic telemetry fixture",
+  "public_no_login": true,
+  "replay_advances": true,
+  "bridge_minimal": true,
+  "load_lost_indeterminate": true,
+  "stale_without_current_assessment": true,
+  "bridge_offline_observed": true,
+  "bridge_recovery_observed": true,
+  "finished_without_current_assessment": true,
+  "protected_login_preserved": true,
+  "mobile_device": false,
+  "physical_sound_vibration": false,
+  "source_camera": false
+}

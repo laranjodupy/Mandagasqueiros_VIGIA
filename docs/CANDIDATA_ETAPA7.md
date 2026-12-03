@@ -18,3 +18,19 @@ Arquivo, câmera USB e URL HTTP/RTSP continuam no motor local integrado de `feat
 Publicar somente frontend/. Guardar VIGIA_BACKEND_URL (HTTPS /api/v1), credenciais do túnel, sessão, Redis, usuários e assignments como Sensitive Production. Preview sem segredos. VIGIA_PUBLIC_DEMO_RUN é opt-in server-only para uma run sintética atual, nunca câmeras reais. VIGIA_ALLOW_LOCAL_HTTP não vai para Vercel. A preparação local não comprova deployment/HTTPS ou teste físico; consultar o RESULTADO da Etapa 7.
 
 Replay de telemetria é uma representação esquemática de vídeo sintético gravado. Carga perdida, stale, espera, erro, perda de comunicação e fim não indicam segurança. O replay não dispara avisos de risco atual. Clipes FMP4 podem exigir download e player compatível; não se declara reprodução sem frame decodificado.
+
+## Testes Python com os ambientes separados existentes
+
+Na máquina validada, o ambiente da API tinha pytest/FastAPI, mas não OpenCV; o do motor tinha OpenCV/CUDA, mas não pytest. Não foi necessário instalar ou atualizar pacotes. A suíte integrada de 52 casos foi executada pelo Python do motor com os pacotes da API adicionados somente ao processo de teste:
+
+```powershell
+$testPathBefore = $env:PYTHONPATH
+try {
+  $env:PYTHONPATH = (Resolve-Path .venv-api/Lib/site-packages).Path
+  .venv-engine/Scripts/python.exe -m pytest -q
+} finally {
+  $env:PYTHONPATH = $testPathBefore
+}
+```
+
+Em worktrees que reutilizam ambientes de outra pasta, informar o caminho real equivalente. A candidata não copia .env.local ou credenciais da pasta anterior. As seis falhas de scripts/prova_correcoes.py são preexistentes e constam no relatório; a aprovação das suítes não substitui esse benchmark ou validação operacional.

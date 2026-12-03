@@ -1,0 +1,130 @@
+{
+  "status": "PASS",
+  "origin": "https://vigia-demo-etapa6.vercel.app",
+  "scope": "bootstrap users without grants",
+  "checks": [
+    {
+      "name": "no_session",
+      "status": 401,
+      "bytes": 28,
+      "rtt_ms": 525
+    },
+    {
+      "name": "login_supervisor-demo",
+      "status": 200,
+      "bytes": 22,
+      "rtt_ms": 608
+    },
+    {
+      "name": "session_supervisor-demo",
+      "status": 200,
+      "bytes": 42,
+      "rtt_ms": 326
+    },
+    {
+      "name": "runs_supervisor-demo",
+      "status": 200,
+      "bytes": 2,
+      "rtt_ms": 328
+    },
+    {
+      "name": "logout_supervisor-demo",
+      "status": 200,
+      "bytes": 23,
+      "rtt_ms": 314
+    },
+    {
+      "name": "revoked_copy_supervisor-demo",
+      "status": 401,
+      "bytes": 27,
+      "rtt_ms": 316
+    },
+    {
+      "name": "real_redis_revocation_supervisor-demo",
+      "ttl_s": 3599,
+      "cookie_secure": true,
+      "cookie_http_only": true,
+      "cookie_same_site": "Strict"
+    },
+    {
+      "name": "login_worker-a",
+      "status": 200,
+      "bytes": 22,
+      "rtt_ms": 447
+    },
+    {
+      "name": "session_worker-a",
+      "status": 200,
+      "bytes": 38,
+      "rtt_ms": 315
+    },
+    {
+      "name": "runs_worker-a",
+      "status": 200,
+      "bytes": 2,
+      "rtt_ms": 318
+    },
+    {
+      "name": "logout_worker-a",
+      "status": 200,
+      "bytes": 23,
+      "rtt_ms": 318
+    },
+    {
+      "name": "revoked_copy_worker-a",
+      "status": 401,
+      "bytes": 27,
+      "rtt_ms": 314
+    },
+    {
+      "name": "real_redis_revocation_worker-a",
+      "ttl_s": 3599,
+      "cookie_secure": true,
+      "cookie_http_only": true,
+      "cookie_same_site": "Strict"
+    },
+    {
+      "name": "login_worker-b",
+      "status": 200,
+      "bytes": 22,
+      "rtt_ms": 441
+    },
+    {
+      "name": "session_worker-b",
+      "status": 200,
+      "bytes": 38,
+      "rtt_ms": 435
+    },
+    {
+      "name": "runs_worker-b",
+      "status": 200,
+      "bytes": 2,
+      "rtt_ms": 322
+    },
+    {
+      "name": "logout_worker-b",
+      "status": 200,
+      "bytes": 23,
+      "rtt_ms": 332
+    },
+    {
+      "name": "revoked_copy_worker-b",
+      "status": 401,
+      "bytes": 27,
+      "rtt_ms": 320
+    },
+    {
+      "name": "real_redis_revocation_worker-b",
+      "ttl_s": 3599,
+      "cookie_secure": true,
+      "cookie_http_only": true,
+      "cookie_same_site": "Strict"
+    }
+  ],
+  "client_assets_scanned": 7,
+  "private_marker_hits": 0,
+  "backend_domain_hits_in_client": 0,
+  "normal_tls": true,
+  "private_known_key_registry": true,
+  "browser_logout_keys": "not extracted; leave revocation TTLs intact until safe retirement"
+}
