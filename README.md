@@ -3,7 +3,7 @@
 Front público (Vite + TypeScript) servido na Vercel, com replay das câmeras
 processadas e cartão ao vivo alimentado pela ponte PC → Vercel.
 
-## Decisões registradas
+## Decisões 
 
 - **B5 — `ine.mp4` (02/12):** nenhuma pessoa entrou em zona vermelha/amarela
   (100% `g`, `lv=green`, 0 alertas). Cena tratada como **"sem alerta (correto)"**;
