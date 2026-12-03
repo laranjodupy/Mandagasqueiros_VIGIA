@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "kind": "compiled local Next; replay only, no API/Redis/engine/private env",
+  "public_entry": 200,
+  "frames": 360,
+  "live_state": "unconfigured",
+  "current": false,
+  "private_without_session": 401,
+  "physical_device_tested": false,
+  "owned_server_closed": true
+}

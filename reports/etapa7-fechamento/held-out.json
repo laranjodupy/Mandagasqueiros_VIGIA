@@ -1,0 +1,509 @@
+{
+  "kind": "held-out seeds 1..5; no acceptance limits changed; robustness observation, not operational certification",
+  "runs": [
+    {
+      "seed": 1,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": true,
+      "transport_error_m": 0.12656878565093466,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": false,
+      "transport_error_m": 0.29039874252299086,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "scene": "aproxima",
+      "calibrated_fov": true,
+      "transport_error_m": 0.1279644414815398,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 1,
+      "scene": "aproxima",
+      "calibrated_fov": false,
+      "transport_error_m": 0.2883999816442944,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 1,
+      "scene": "deposita_longe",
+      "calibrated_fov": true,
+      "transport_error_m": 0.12656878565093466,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 1,
+      "scene": "deposita_longe",
+      "calibrated_fov": false,
+      "transport_error_m": 0.29039874252299086,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ],
+        [
+          25.8,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": true,
+      "transport_error_m": 0.12428592105776352,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": false,
+      "transport_error_m": 0.2489909296473812,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "scene": "aproxima",
+      "calibrated_fov": true,
+      "transport_error_m": 0.1259901413688362,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 2,
+      "scene": "aproxima",
+      "calibrated_fov": false,
+      "transport_error_m": 0.319696594575501,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 2,
+      "scene": "deposita_longe",
+      "calibrated_fov": true,
+      "transport_error_m": 0.12428592105776352,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 2,
+      "scene": "deposita_longe",
+      "calibrated_fov": false,
+      "transport_error_m": 0.2489909296473812,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ],
+        [
+          26.0,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": true,
+      "transport_error_m": 0.14665466162302865,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": false,
+      "transport_error_m": 0.21770884756780853,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "scene": "aproxima",
+      "calibrated_fov": true,
+      "transport_error_m": 0.13153384590041975,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 3,
+      "scene": "aproxima",
+      "calibrated_fov": false,
+      "transport_error_m": 0.30073789950376695,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 3,
+      "scene": "deposita_longe",
+      "calibrated_fov": true,
+      "transport_error_m": 0.14665466162302865,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 3,
+      "scene": "deposita_longe",
+      "calibrated_fov": false,
+      "transport_error_m": 0.21770884756780853,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ],
+        [
+          26.5,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": true,
+      "transport_error_m": 0.13490898204235324,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": false,
+      "transport_error_m": 0.34778491920744087,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.8,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "scene": "aproxima",
+      "calibrated_fov": true,
+      "transport_error_m": 0.12905031690739235,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 4,
+      "scene": "aproxima",
+      "calibrated_fov": false,
+      "transport_error_m": 0.20063173370400356,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 4,
+      "scene": "deposita_longe",
+      "calibrated_fov": true,
+      "transport_error_m": 0.13490898204235324,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 4,
+      "scene": "deposita_longe",
+      "calibrated_fov": false,
+      "transport_error_m": 0.34778491920744087,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.8,
+          [
+            1
+          ]
+        ],
+        [
+          26.7,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": true,
+      "transport_error_m": 0.11799474138717374,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "scene": "afasta_e_devolve",
+      "calibrated_fov": false,
+      "transport_error_m": 0.23867528986816341,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.8,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "scene": "aproxima",
+      "calibrated_fov": true,
+      "transport_error_m": 0.1216455290323219,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 5,
+      "scene": "aproxima",
+      "calibrated_fov": false,
+      "transport_error_m": 0.2684806830961912,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": null,
+      "events_after_28s": 0,
+      "alerts": []
+    },
+    {
+      "seed": 5,
+      "scene": "deposita_longe",
+      "calibrated_fov": true,
+      "transport_error_m": 0.11799474138717374,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.9,
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 5,
+      "scene": "deposita_longe",
+      "calibrated_fov": false,
+      "transport_error_m": 0.23867528986816341,
+      "fraction_in_flight": 1.0,
+      "post_support_samples": 0,
+      "events_in_window": 1,
+      "events_after_28s": 0,
+      "alerts": [
+        [
+          13.8,
+          [
+            1
+          ]
+        ],
+        [
+          26.1,
+          [
+            2
+          ]
+        ]
+      ]
+    }
+  ],
+  "max_error_calibrated_m": 0.14665466162302865,
+  "min_flight_fraction": 1.0,
+  "max_post_support_samples": 0,
+  "events_after_28s": 0
+}

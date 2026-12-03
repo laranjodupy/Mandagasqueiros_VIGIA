@@ -1,3 +1,4 @@
+> **Atualização de 03/12/2026 — rodada de fechamento:** as seis falhas geométricas deste relatório histórico foram corrigidas/delimitadas: 27/27 critérios, sem alteração de gabaritos ou limites; 61 testes Python e 85 frontend aprovados. O FOV errado continua sem precisão operacional garantida. QA-13/14/19/20 permanecem BLOCKED. Consulte [fechamento](../etapa7-fechamento/RESULTADO.md) e [entrega](../etapa8-entrega/RESULTADO.md). O conteúdo abaixo preserva a linha de base e as evidências da primeira rodada, não o estado final da geometria.
 # Etapa 7 — Integração e QA da candidata
 
 ## Resultado e decisão de prontidão

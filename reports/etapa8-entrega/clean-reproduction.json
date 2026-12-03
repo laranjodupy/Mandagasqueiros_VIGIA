@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "checkout_commit": "f3a5d971dfe728bace20901ec4885c2f22c3b618",
+  "scope": "clean Git worktree, fresh node_modules/.next, no private .env; existing validated Python/CUDA runtimes reused explicitly",
+  "commands": [
+    {
+      "name": "npm-ci-offline",
+      "exit": 0
+    },
+    {
+      "name": "frontend-tests",
+      "exit": 0
+    },
+    {
+      "name": "typecheck",
+      "exit": 0
+    },
+    {
+      "name": "build",
+      "exit": 0
+    },
+    {
+      "name": "python-tests",
+      "exit": 0
+    }
+  ],
+  "checks": [
+    {
+      "public_entry": 200,
+      "login_required": false
+    },
+    {
+      "protected_form": 200
+    },
+    {
+      "private_data_without_session": 401
+    },
+    {
+      "public_parameter_manipulation": 400
+    },
+    {
+      "public_write": 405
+    },
+    {
+      "replay_frames": 360,
+      "person_ids": false
+    },
+    {
+      "finite_source_frames": 300,
+      "finished": true,
+      "metrics_available": true,
+      "public_after_finish_current": false
+    }
+  ],
+  "source_mode": "finite recorded synthetic video, real YOLO/CUDA; not physical camera",
+  "private_configuration_copied": false,
+  "owned_services_closed": true
+}

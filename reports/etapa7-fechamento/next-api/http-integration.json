@@ -1,0 +1,167 @@
+{
+  "backend": "local FastAPI",
+  "run_id": "ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f",
+  "checks": [
+    {
+      "name": "no cookie",
+      "status": 401
+    },
+    {
+      "name": "forged cookie",
+      "status": 401
+    },
+    {
+      "name": "authorized scoped runs",
+      "status": 200
+    },
+    {
+      "name": "real status",
+      "status": 200
+    },
+    {
+      "name": "real telemetry",
+      "status": 200
+    },
+    {
+      "name": "real alerts",
+      "status": 200
+    },
+    {
+      "name": "real metrics",
+      "status": 200
+    },
+    {
+      "name": "worker scoped status",
+      "status": 200
+    },
+    {
+      "name": "worker finished not evaluable",
+      "status": 200
+    },
+    {
+      "name": "worker filtered alerts",
+      "status": 200
+    },
+    {
+      "name": "worker metrics denied",
+      "status": 403
+    },
+    {
+      "name": "worker clip denied",
+      "status": 403
+    },
+    {
+      "name": "unassigned run denied",
+      "status": 403
+    },
+    {
+      "name": "query manipulation denied",
+      "status": 400
+    },
+    {
+      "name": "duplicate UUID denied",
+      "status": 400
+    },
+    {
+      "name": "post rejected",
+      "status": 405
+    },
+    {
+      "name": "head rejected",
+      "status": 405
+    },
+    {
+      "name": "no catch-all proxy",
+      "status": 404
+    },
+    {
+      "name": "full clip",
+      "status": 200
+    },
+    {
+      "name": "bounded range",
+      "status": 206
+    },
+    {
+      "name": "suffix range",
+      "status": 206
+    },
+    {
+      "name": "open range",
+      "status": 206
+    },
+    {
+      "name": "unsatisfiable range",
+      "status": 416
+    },
+    {
+      "name": "multi range denied",
+      "status": 400
+    },
+    {
+      "name": "If-Range matching ETag",
+      "status": 206
+    },
+    {
+      "name": "If-Range matching date",
+      "status": 206
+    },
+    {
+      "name": "If-Range divergent ETag",
+      "status": 200
+    },
+    {
+      "name": "If-Range divergent date",
+      "status": 200
+    },
+    {
+      "name": "If-Range invalid",
+      "status": 400
+    },
+    {
+      "name": "If-Range invalid",
+      "status": 400
+    },
+    {
+      "name": "If-Range invalid",
+      "status": 400
+    },
+    {
+      "name": "If-Range invalid",
+      "status": 400
+    },
+    {
+      "name": "conditional unsatisfiable range",
+      "status": 416
+    }
+  ],
+  "conditional_results": [
+    {
+      "name": "matching ETag",
+      "status": 206,
+      "bytes": 100,
+      "sha256": "3943e757678f89d4d3f17a27274547dfadb2f18a289d3f4d6f684ab23c8b91f1"
+    },
+    {
+      "name": "matching date",
+      "status": 206,
+      "bytes": 100,
+      "sha256": "3943e757678f89d4d3f17a27274547dfadb2f18a289d3f4d6f684ab23c8b91f1"
+    },
+    {
+      "name": "divergent ETag",
+      "status": 200,
+      "bytes": 3320200,
+      "sha256": "73d567e1d14c1d510be62cd25786416b81b57ff346783f87bb73f50055a2ef7c"
+    },
+    {
+      "name": "divergent date",
+      "status": 200,
+      "bytes": 3320200,
+      "sha256": "73d567e1d14c1d510be62cd25786416b81b57ff346783f87bb73f50055a2ef7c"
+    }
+  ],
+  "static_files_scanned": 32,
+  "secret_markers_found": 0,
+  "clip_sha256": "73d567e1d14c1d510be62cd25786416b81b57ff346783f87bb73f50055a2ef7c"
+}

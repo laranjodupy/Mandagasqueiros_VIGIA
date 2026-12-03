@@ -1,0 +1,33 @@
+{
+  "kind": "input sensitivity only; no source, ground truth or original acceptance predicate changed",
+  "cases": [
+    {
+      "assumed_center_at_support_m": 0.3,
+      "actual_volume_height_m": 0.5,
+      "actual_center_at_support_m": 0.25,
+      "scene": "afasta_e_devolve",
+      "transport_error_m": 0.1375368559524539
+    },
+    {
+      "assumed_center_at_support_m": 0.3,
+      "actual_volume_height_m": 0.5,
+      "actual_center_at_support_m": 0.25,
+      "scene": "aproxima",
+      "transport_error_m": 0.13415604208645007
+    },
+    {
+      "assumed_center_at_support_m": 0.25,
+      "actual_volume_height_m": 0.5,
+      "actual_center_at_support_m": 0.25,
+      "scene": "afasta_e_devolve",
+      "transport_error_m": 0.14259212183833353
+    },
+    {
+      "assumed_center_at_support_m": 0.25,
+      "actual_volume_height_m": 0.5,
+      "actual_center_at_support_m": 0.25,
+      "scene": "aproxima",
+      "transport_error_m": 0.13592589480276188
+    }
+  ]
+}

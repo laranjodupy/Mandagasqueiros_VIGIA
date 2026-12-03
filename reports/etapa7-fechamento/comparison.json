@@ -1,0 +1,12 @@
+{
+  "baseline_commit": "9fb2f0ec4dc6543619a0e1ffc9d010580e6455ae",
+  "engine_commit": "ed8d88998f81f6add6da850bf77ae18a96c796e9",
+  "criteria_unchanged": true,
+  "before_pass": 21,
+  "before_fail": 6,
+  "after_pass": 27,
+  "after_fail": 0,
+  "previously_passing_regressions": 0,
+  "gabarito_files_modified": false,
+  "original_benchmark_modified": false
+}

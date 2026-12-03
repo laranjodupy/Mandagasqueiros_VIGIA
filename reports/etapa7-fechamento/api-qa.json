@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "kind": "real HTTP API; synthetic fixtures, not real camera",
+  "checks": [
+    {
+      "name": "health",
+      "status": 200
+    },
+    {
+      "name": "swagger",
+      "status": 200
+    },
+    {
+      "name": "openapi",
+      "status": 200
+    },
+    {
+      "name": "create simulation",
+      "status": 201
+    },
+    {
+      "name": "waiting",
+      "status": 200
+    },
+    {
+      "name": "waiting latest",
+      "status": 404
+    },
+    {
+      "name": "telemetry",
+      "status": 200
+    },
+    {
+      "name": "idempotent telemetry",
+      "status": 200
+    },
+    {
+      "name": "older frame",
+      "status": 409
+    },
+    {
+      "name": "same frame conflict",
+      "status": 409
+    },
+    {
+      "name": "bad UUID",
+      "status": 422
+    },
+    {
+      "name": "bad telemetry",
+      "status": 422
+    },
+    {
+      "name": "new alert",
+      "status": 201
+    },
+    {
+      "name": "alert retry",
+      "status": 200
+    },
+    {
+      "name": "create simulation",
+      "status": 201
+    },
+    {
+      "name": "isolated list",
+      "status": 200
+    },
+    {
+      "name": "cross-run event",
+      "status": 404
+    },
+    {
+      "name": "pending clip",
+      "status": 404
+    },
+    {
+      "name": "lost load",
+      "status": 200
+    },
+    {
+      "name": "lost latest",
+      "status": 200
+    },
+    {
+      "name": "stale",
+      "status": 200
+    },
+    {
+      "name": "recovery",
+      "status": 200
+    },
+    {
+      "name": "receiving after recovery",
+      "status": 200
+    },
+    {
+      "name": "metrics",
+      "status": 200
+    },
+    {
+      "name": "finish",
+      "status": 200
+    },
+    {
+      "name": "finish idempotent",
+      "status": 200
+    },
+    {
+      "name": "finished",
+      "status": 200
+    },
+    {
+      "name": "create camera",
+      "status": 201
+    },
+    {
+      "name": "camera telemetry",
+      "status": 200
+    },
+    {
+      "name": "camera finish",
+      "status": 200
+    },
+    {
+      "name": "isolation finish",
+      "status": 200
+    }
+  ],
+  "openapi_operations": 15,
+  "rtt_local": {
+    "unit": "ms",
+    "n": 40,
+    "median": 0.6976,
+    "p95": 0.7928,
+    "method": "sequential HTTP GET /health including body, persistent httpx connection; Windows loopback",
+    "samples": [
+      0.6922,
+      0.7928,
+      0.754,
+      0.6997,
+      0.6897,
+      0.7409,
+      0.6726,
+      0.681,
+      0.6676,
+      0.714,
+      0.6659,
+      0.7181,
+      0.7078,
+      0.7018,
+      0.6712,
+      0.7186,
+      0.6962,
+      0.6925,
+      0.7022,
+      0.6869,
+      0.7977,
+      0.6896,
+      0.7471,
+      0.859,
+      0.7351,
+      0.6816,
+      0.7067,
+      0.7333,
+      0.7471,
+      0.6755,
+      0.7752,
+      0.7636,
+      0.6763,
+      0.6953,
+      0.6843,
+      0.6748,
+      0.699,
+      0.6831,
+      0.657,
+      0.6895
+    ]
+  }
+}

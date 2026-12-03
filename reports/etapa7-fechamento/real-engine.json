@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "run": {
+    "camera_id": "etapa7-synthetic-8f90963379",
+    "source_mode": "video",
+    "run_id": "ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f",
+    "created_at": "2026-12-03T14:33:16.421007Z",
+    "finished_at": "2026-12-03T14:34:53.818034Z"
+  },
+  "api_status": {
+    "run": {
+      "camera_id": "etapa7-synthetic-8f90963379",
+      "source_mode": "video",
+      "run_id": "ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f",
+      "created_at": "2026-12-03T14:33:16.421007Z",
+      "finished_at": "2026-12-03T14:34:53.818034Z"
+    },
+    "state": "finished",
+    "latest_frame_id": 1079,
+    "last_telemetry_at": "2026-12-03T14:34:53.804030Z",
+    "telemetry_age_s": 0.031000000002677552,
+    "stale_after_s": 5.0,
+    "alerts_count": 2,
+    "metrics_available": true
+  },
+  "summary": {
+    "video": "sintetico_5.mp4",
+    "frames": 1080,
+    "alertas_criticos": 2,
+    "fps_medio": 11.9,
+    "pct_indeterminado": 19.4,
+    "pct_aproximado": 0.0,
+    "angulo_max_observado_deg": 3.8,
+    "cobertura_balanco_pct": 100.0,
+    "escala_px_por_m": 86.9,
+    "escala_fonte": "homography_local_scale",
+    "modelo": "yolo26n.pt",
+    "imgsz": 928,
+    "largura_carga_m": 0.6,
+    "profundidade": {
+      "metodo": "prumo+escala",
+      "pct_fusao_escala": 0.0,
+      "pct_prumo_congelado": 9.0,
+      "pct_escala_descartada": 68.7,
+      "erro_altura_admitido_m": 0.1,
+      "erro_altura_medio_m": 0.1,
+      "pct_altura_por_gancho": 69.3
+    },
+    "fov": {
+      "graus": 75.0,
+      "fonte": "tabuleiro",
+      "calibrado": true,
+      "incerteza_graus": 1.5,
+      "aviso": null,
+      "nota": null,
+      "foco_diverge_pct": 0.0
+    },
+    "zona_conservadora": {
+      "margem_media_m": 0.27,
+      "margem_max_m": 1.23
+    }
+  },
+  "wall_elapsed_s": 103.4210000000021,
+  "throughput_frames_per_wall_s": 10.442753405981165,
+  "fps_ema": {
+    "unit": "frames/s",
+    "n": 1080,
+    "median": 11.593508735260055,
+    "p95": 13.421286155510378,
+    "method": "copy existing motor EMA samples only when it calculates final summary; no per-frame tracing or algorithm change"
+  },
+  "precision_recall": "not calculated: no validated detector-to-ground-truth correspondence",
+  "exit": 0
+}

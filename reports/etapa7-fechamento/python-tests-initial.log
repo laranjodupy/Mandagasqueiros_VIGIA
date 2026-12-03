@@ -1,0 +1,25 @@
+..................F........................................              [100%]
+================================== FAILURES ===================================
+_________ test_prumo_manual_permanece_o_mesimo_pixel_apos_reancoragem _________
+
+    def test_prumo_manual_permanece_o_mesimo_pixel_apos_reancoragem():
+        icada = Icada([300.0, 400.0], (500.0, 300.0), 450.0, 1.0, tem_prumo=True)
+        icada.on = True
+
+        icada.hist = [(0.0, 1.0, 1.0, 0.4), (0.2, 1.0, 1.0, 0.4), (0.4, 1.0, 1.0, 0.4),
+                      (0.6, 1.0, 1.0, 0.4), (0.8, 1.0, 1.0, 0.4), (1.0, 1.0, 1.0, 0.4)]
+        icada.on, reancorou = icada.atualizar(1.1, 500.0, 300.0, 300.0, 150.0, z_cg=0.0, pos_chao=(1.0, 1.0))
+
+>       assert reancorou
+E       assert False
+
+tests\test_prumo.py:28: AssertionError
+============================== warnings summary ===============================
+..\Mandagasqueiros_VIGIA\.venv-api\Lib\site-packages\starlette\testclient.py:45
+  C:\Users\iath\Downloads\OrquestradorHackIA\Hack.IA++\Mandagasqueiros_VIGIA\.venv-api\Lib\site-packages\starlette\testclient.py:45: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_prumo.py::test_prumo_manual_permanece_o_mesimo_pixel_apos_reancoragem
+1 failed, 58 passed, 1 warning in 3.61s

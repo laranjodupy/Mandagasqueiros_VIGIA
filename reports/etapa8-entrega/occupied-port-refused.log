@@ -1,0 +1,7 @@
+usage: demo_candidate.py [-h] [--source SOURCE] [--mode {arquivo,camera}]
+                         [--device {cuda,cpu,auto}] [--headless]
+                         [--max-frames MAX_FRAMES] [--calibration CALIBRATION]
+                         [--output OUTPUT] [--public-synthetic]
+                         [--env-file ENV_FILE] [--api-python API_PYTHON]
+                         [--engine-python ENGINE_PYTHON] [--seconds SECONDS]
+demo_candidate.py: error: port 8027 already in use; no process was replaced

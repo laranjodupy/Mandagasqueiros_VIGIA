@@ -1,0 +1,1449 @@
+INFO:     Started server process [19908]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8027 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57154 - "POST /api/v1/runs HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57156 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57157 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57158 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57159 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57160 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57161 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57162 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57163 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57164 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57165 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57166 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57167 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57168 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57169 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57170 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57171 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57172 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57173 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57174 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57175 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57176 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57177 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57178 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57179 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57180 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57181 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57182 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57183 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57184 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57185 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57186 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57187 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57188 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57190 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57191 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57192 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57193 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57194 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57195 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57196 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57197 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57198 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57199 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57200 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57201 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57202 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57203 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57204 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57205 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57206 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57207 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57208 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57209 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57210 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57211 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57212 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57213 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57214 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57215 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57216 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57217 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57218 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57219 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57220 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57221 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57222 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57223 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57224 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57225 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57226 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57227 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57228 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57229 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57230 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57231 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57232 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57233 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57234 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57235 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57236 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57237 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57238 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57239 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57240 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57241 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57242 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57243 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57244 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57245 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57246 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57247 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57248 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57249 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57250 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57251 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57252 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57253 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57254 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57255 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57256 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57257 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57258 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57259 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57260 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57261 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57262 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57263 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57264 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57265 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57266 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57267 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57268 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57269 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57270 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57271 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57272 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57273 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57274 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57275 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57276 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57277 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57278 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57279 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57280 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57281 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57282 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57283 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57284 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57285 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57286 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57287 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57288 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57289 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57290 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57291 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57292 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57293 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57294 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57295 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57296 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57297 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57298 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57299 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57300 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57301 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57302 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57303 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57304 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57305 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57306 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57307 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57308 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57309 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57310 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57311 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57312 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57313 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57314 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57315 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57316 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57317 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57318 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57319 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57320 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57321 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57322 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57323 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57324 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57325 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57326 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57327 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57328 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57329 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57330 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57331 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57332 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57333 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57334 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57335 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57336 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57337 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57338 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57339 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57340 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57341 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57342 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57343 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57344 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57345 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57346 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57347 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57348 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57349 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57350 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57351 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57352 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57353 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57354 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57355 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57356 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57357 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57358 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57359 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57360 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57361 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57362 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57363 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57364 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57365 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57366 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57367 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57368 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57369 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57370 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57371 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57372 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57373 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57374 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57375 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57376 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57377 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57378 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57379 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57380 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57381 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57382 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57383 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57384 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57385 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57386 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57387 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57388 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57389 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57391 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57392 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57393 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57394 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57395 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57396 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57397 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57398 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57403 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57405 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57406 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57407 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57408 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57409 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57410 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57411 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57412 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57413 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57414 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57415 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57416 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57417 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57418 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57419 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57420 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57421 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57422 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57423 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57424 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57425 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57426 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57427 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57428 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57429 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57430 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57431 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57432 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57433 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57435 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57436 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57437 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57438 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57439 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57440 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57441 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57442 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57443 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57444 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57445 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57446 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57447 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57448 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57449 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57450 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57451 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57452 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57453 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57455 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57456 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57457 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57458 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57459 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57460 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57461 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57462 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57463 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57464 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57465 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57466 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57467 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57468 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57469 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57470 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57471 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57472 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57473 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57474 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57475 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57476 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57477 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57478 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57479 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57480 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57481 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57482 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57483 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57484 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57485 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57486 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57487 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57488 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57489 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57490 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57491 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57492 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57493 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57494 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57495 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57496 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57497 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57498 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57499 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57500 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57501 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57502 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57503 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57504 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57505 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57506 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57507 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57508 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57509 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57510 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57511 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57512 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57513 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57514 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57515 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57516 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57517 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57518 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57519 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57520 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57521 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57522 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57523 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57524 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57525 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57526 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57527 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57529 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57530 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57531 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57532 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57533 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57534 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57535 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57536 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57537 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57538 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57539 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57540 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57541 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57542 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57543 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57544 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57545 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57546 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57547 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57548 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57549 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57550 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57551 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57552 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57553 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57554 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57555 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57556 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57557 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57558 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57559 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57560 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57561 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57562 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57563 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57564 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57565 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57566 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57567 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57568 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57569 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57570 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57571 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57572 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57573 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57574 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57575 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57576 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57577 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57579 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57580 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57581 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57582 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57583 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57584 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57585 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57586 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57587 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57588 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57589 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57590 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57591 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57592 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57593 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57594 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57595 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57596 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57597 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57598 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57599 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57600 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57601 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57602 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57603 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57604 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57605 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57606 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57607 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57608 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57609 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57610 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57611 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57612 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57613 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57614 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57615 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57616 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57617 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57618 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57619 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57620 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57621 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57622 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57623 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57624 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57625 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57626 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57627 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57628 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57629 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57630 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57631 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57632 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57633 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57634 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57635 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57636 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57637 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57638 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57639 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57640 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57641 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57642 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57643 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57644 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57645 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57646 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57647 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57648 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57649 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57650 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57651 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57652 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57653 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57654 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57655 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57656 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57657 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57658 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57659 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57660 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57661 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57662 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57663 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57664 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57665 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57666 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57667 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57668 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57669 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57670 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57671 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57672 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57673 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57674 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57675 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57676 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57677 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57678 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57679 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57680 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57681 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57682 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57683 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57684 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57685 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57686 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57687 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57688 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57689 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57690 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57691 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57692 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57693 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57694 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57695 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57696 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57697 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57698 - "POST /api/v1/alerts HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57699 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57700 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57701 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57702 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57703 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57704 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57705 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57706 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57707 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57708 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57709 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57710 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57711 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57712 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57713 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57714 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57715 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57716 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57717 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57718 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57719 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57720 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57721 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57722 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57723 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57724 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57725 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57726 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57727 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57728 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57729 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57730 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57731 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57732 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57733 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57734 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57735 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57736 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57737 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57738 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57739 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57741 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57742 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57743 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57744 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57745 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57746 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57747 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57748 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57749 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57750 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57751 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57752 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57753 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57754 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57755 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57756 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57757 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57758 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57759 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57760 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57761 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57762 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57763 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57764 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57765 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57766 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57767 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57768 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57769 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57770 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57771 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57772 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57773 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57774 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57775 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57776 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57777 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57778 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57779 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57780 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57781 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57782 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57783 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57784 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57785 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57786 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57788 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57789 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57790 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57791 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57792 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57793 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57794 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57796 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57797 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57798 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57799 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57800 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57801 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57802 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57803 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57804 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57805 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57806 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57807 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57808 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57809 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57810 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57811 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57812 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57813 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57814 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57815 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57816 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57817 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57818 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57819 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57820 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57821 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57822 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57823 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57824 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57825 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57826 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57827 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57828 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57829 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57830 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57831 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57832 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57833 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57834 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57835 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57836 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57837 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57838 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57839 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57840 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57841 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57842 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57844 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57845 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57846 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57847 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57848 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57849 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57850 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57851 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57852 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57853 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57854 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57855 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57856 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57857 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57858 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57859 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57860 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57861 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57862 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57863 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57865 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57866 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57867 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57868 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57870 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57871 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57872 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57873 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57874 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57875 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57876 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57877 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57878 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57879 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57880 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57881 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57882 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57883 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57884 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57885 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57886 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57887 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57888 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57889 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57890 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57891 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57892 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57893 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57894 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57895 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57896 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57897 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57898 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57899 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57900 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57901 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57902 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57903 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57904 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57905 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57906 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57907 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57908 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57909 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57910 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57911 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57912 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57913 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57914 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57915 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57917 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57918 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57919 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57920 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57921 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57922 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57924 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57925 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57926 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57927 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57928 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57929 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57930 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57931 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57932 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57933 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57934 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57935 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57936 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57937 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57938 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57939 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57940 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57941 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57942 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57943 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57944 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57945 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57946 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57947 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57948 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57949 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57950 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57951 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57952 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57953 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57955 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57956 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57957 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57958 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57959 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57960 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57961 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57962 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57963 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57964 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57965 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57967 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57968 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57969 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57970 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57971 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57972 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57973 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57974 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57975 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57976 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57977 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57978 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57979 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57980 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57981 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57982 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57983 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57984 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57985 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57986 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57987 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57988 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57989 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57990 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57991 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57992 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57993 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57994 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57995 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57996 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57997 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57998 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:57999 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58000 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58001 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58002 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58003 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58004 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58005 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58006 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58007 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58008 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58009 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58010 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58011 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58012 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58013 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58014 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58015 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58016 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58017 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58018 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58019 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58020 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58021 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58022 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58023 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58024 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58025 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58026 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58027 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58028 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58029 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58030 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58032 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58033 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58034 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58035 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58036 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58037 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58038 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58039 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58040 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58041 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58042 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58044 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58045 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58046 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58047 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58048 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58049 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58050 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58051 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58052 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58053 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58054 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58055 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58056 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58057 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58058 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58059 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58060 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58061 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58062 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58063 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58064 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58065 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58066 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58067 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58068 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58069 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58070 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58071 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58072 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58073 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58074 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58075 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58076 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58077 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58078 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58079 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58080 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58081 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58082 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58083 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58084 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58085 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58086 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58087 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58088 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58089 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58090 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58091 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58092 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58093 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58094 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58095 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58096 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58097 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58098 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58100 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58101 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58102 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58103 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58104 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58105 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58106 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58107 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58108 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58109 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58110 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58111 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58112 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58113 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58114 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58115 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58116 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58117 - "POST /api/v1/alerts HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58118 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58119 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58120 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58121 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58122 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58123 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58124 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58125 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58126 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58127 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58128 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58129 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58130 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58131 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58132 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58133 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58134 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58135 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58136 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58137 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58138 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58139 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58140 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58141 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58142 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58143 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58144 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58145 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58146 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58147 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58148 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58149 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58150 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58151 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58152 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58153 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58154 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58155 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58156 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58157 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58158 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58159 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58160 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58161 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58162 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58163 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58164 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58165 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58166 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58167 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58168 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58169 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58170 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58171 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58172 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58173 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58174 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58175 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58176 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58177 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58178 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58179 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58180 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58181 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58182 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58184 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58185 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58186 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58187 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58189 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58190 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58191 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58192 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58193 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58194 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58195 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58196 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58197 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58198 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58199 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58200 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58201 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58202 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58203 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58204 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58205 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58206 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58207 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58208 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58209 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58210 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58211 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58212 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58213 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58214 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58215 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58216 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58217 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58218 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58219 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58220 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58221 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58222 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58223 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58224 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58225 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58226 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58227 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58228 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58229 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58230 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58231 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58232 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58233 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58234 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58236 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58237 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58238 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58239 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58240 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58242 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58243 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58244 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58245 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58246 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58247 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58248 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58249 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58250 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58251 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58252 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58253 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58254 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58255 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58256 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58257 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58258 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58259 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58260 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58261 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58262 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58263 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58264 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58265 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58266 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58267 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58268 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58269 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58270 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58271 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58272 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58273 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58274 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58275 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58276 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58277 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58278 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58279 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58280 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58281 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58282 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58283 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58284 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58285 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58286 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58287 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58288 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58289 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58290 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58291 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58292 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58293 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58294 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58295 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58296 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58297 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58298 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58299 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58300 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58301 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58302 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58303 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58305 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58306 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58307 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58308 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58309 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58310 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58311 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58312 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58313 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58314 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58315 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58316 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58317 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58318 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58320 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58321 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58322 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58323 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58324 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58325 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58326 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58327 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58328 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58329 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58330 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58331 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58332 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58333 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58334 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58335 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58336 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58337 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58338 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58339 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58340 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58341 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58342 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58343 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58344 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58345 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58346 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58347 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58348 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58349 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58350 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58351 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58352 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58353 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58354 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58355 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58356 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58357 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58358 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58359 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58360 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58361 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58362 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58363 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58364 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58365 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58366 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58367 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58368 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58369 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58370 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58371 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58372 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58373 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58374 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58375 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58376 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58377 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58378 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58379 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58380 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58381 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58382 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58383 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58384 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58385 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58386 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58387 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58388 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58389 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58390 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58391 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58392 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58393 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58394 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58395 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58396 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58397 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58398 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58399 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58400 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58401 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58402 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58403 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58404 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58405 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58406 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58407 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58408 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58409 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58410 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58411 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58412 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58413 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58414 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58415 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58416 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58417 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58418 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58419 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58420 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58421 - "POST /api/v1/snapshot?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58422 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58423 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58424 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58426 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58427 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58428 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58429 - "POST /api/v1/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58430 - "POST /api/v1/runs/ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58431 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58432 - "GET /api/v1/status?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "POST /api/v1/runs HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58450 - "GET /api/v1/status?run_id=0811c9d9-8064-4cd4-a447-96e5b37d78e6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "GET /api/v1/telemetry/latest?run_id=0811c9d9-8064-4cd4-a447-96e5b37d78e6 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58450 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "POST /api/v1/telemetry HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58450 - "POST /api/v1/telemetry HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:58450 - "GET /api/v1/status?run_id=invalid HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58450 - "POST /api/v1/telemetry HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:58450 - "POST /api/v1/alerts HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58450 - "POST /api/v1/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "POST /api/v1/runs HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58450 - "GET /api/v1/alerts?run_id=3e39e37b-2d6f-4e66-bc7e-4ca0a975310e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "GET /api/v1/alerts/310556e0-7c11-40df-9579-ba5395755849?run_id=3e39e37b-2d6f-4e66-bc7e-4ca0a975310e HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58450 - "GET /api/v1/alerts/310556e0-7c11-40df-9579-ba5395755849/clip?run_id=0811c9d9-8064-4cd4-a447-96e5b37d78e6 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58450 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58450 - "GET /api/v1/telemetry/latest?run_id=0811c9d9-8064-4cd4-a447-96e5b37d78e6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/status?run_id=0811c9d9-8064-4cd4-a447-96e5b37d78e6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/status?run_id=0811c9d9-8064-4cd4-a447-96e5b37d78e6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "POST /api/v1/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "POST /api/v1/runs/0811c9d9-8064-4cd4-a447-96e5b37d78e6/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "POST /api/v1/runs/0811c9d9-8064-4cd4-a447-96e5b37d78e6/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/status?run_id=0811c9d9-8064-4cd4-a447-96e5b37d78e6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "POST /api/v1/runs HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58451 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "POST /api/v1/runs/d48a90ea-1eb8-4799-9540-74c7fc687be8/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "POST /api/v1/runs/3e39e37b-2d6f-4e66-bc7e-4ca0a975310e/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58452 - "POST /api/v1/runs HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58453 - "POST /api/v1/snapshot?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58454 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58455 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58456 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58457 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58458 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58459 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58460 - "POST /api/v1/snapshot?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58461 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58462 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58463 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58464 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58465 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58466 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58467 - "POST /api/v1/snapshot?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58468 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58469 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58470 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58471 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58472 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58473 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58474 - "POST /api/v1/snapshot?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58475 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58476 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58477 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58478 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58479 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58480 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58481 - "POST /api/v1/snapshot?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58482 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58483 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58485 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58486 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58487 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58488 - "POST /api/v1/alerts HTTP/1.1" 201 Created
+INFO:     127.0.0.1:58489 - "POST /api/v1/snapshot?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58490 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58491 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58492 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58493 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58494 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58495 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58496 - "POST /api/v1/snapshot?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:58497 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58498 - "POST /api/v1/telemetry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58499 - "POST /api/v1/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58500 - "POST /api/v1/runs/cde18f05-8c33-4265-bbbb-4261024f4e0b/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58501 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58502 - "GET /api/v1/status?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58503 - "GET /api/v1/alerts?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58504 - "GET /api/v1/alerts/30f6593c-efa1-4ea2-a488-17df35b2fb78/clip?run_id=cde18f05-8c33-4265-bbbb-4261024f4e0b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58619 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58620 - "GET /api/v1/alerts?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/status?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/telemetry/latest?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f&offset=0&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/metrics?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58619 - "GET /api/v1/metrics?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/status?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/telemetry/latest?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/status?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f&offset=0&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58619 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 416 Requested Range Not Satisfiable
+INFO:     127.0.0.1:58619 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:58619 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:58619 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58619 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58628 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /api/v1/alerts/51aea3e9-d5f9-4d5c-9d0b-d2983df2d8a9/clip?run_id=ea690aa1-fa2f-4ee2-aa6f-b15f0ec1665f HTTP/1.1" 416 Requested Range Not Satisfiable

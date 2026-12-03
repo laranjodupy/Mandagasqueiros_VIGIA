@@ -7,3 +7,5 @@ Etapa 7 PARTIAL, não bloqueou as partes independentes. Relatório: RESULTADO.md
 Matriz: 16 PASS, 4 BLOCKED (túnel externo, Vercel/redes móveis atuais, dispositivo físico, tecla Q). Q não foi enviado; janela nativa aguardou aprovação e fonte terminou no limite. Deployment anônimo rejeitado por auto-review, sem envio e sem contorno. CLI Vercel logged out; ngrok sem credencial disponível. Pacote local de 36 arquivos pronto.
 
 Benchmark geométrico tem seis falhas preexistentes, reproduzidas na branch de origem (21/27). Não alterar tolerâncias para passar. PET pode corrigir com baseline e continuar Etapa 8 independente. Operador ausente; ações humanas reunidas no relatório. Segredos/backups/evidências locais privadas não versionados; serviços próprios encerrados. Hash final/recibo Git em git-receipt.json.
+
+Rodada posterior: consultar ../etapa7-fechamento/RESULTADO.md e ../etapa8-entrega/RESULTADO.md; geometria 27/27, bloqueios externos preservados.

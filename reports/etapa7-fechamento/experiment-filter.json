@@ -1,0 +1,114 @@
+[
+  {
+    "tau_s": 0.4,
+    "scene": "afasta_e_devolve",
+    "bad_S": false,
+    "error_m": 0.15653547182289076,
+    "S_m": 1.9400000000000002
+  },
+  {
+    "tau_s": 0.4,
+    "scene": "afasta_e_devolve",
+    "bad_S": true,
+    "error_m": 0.20961542161355617,
+    "S_m": 1.9
+  },
+  {
+    "tau_s": 0.4,
+    "scene": "aproxima",
+    "bad_S": false,
+    "error_m": 0.15213641255336507,
+    "S_m": 1.9400000000000002
+  },
+  {
+    "tau_s": 0.4,
+    "scene": "aproxima",
+    "bad_S": true,
+    "error_m": 0.1746089712451906,
+    "S_m": 1.9
+  },
+  {
+    "tau_s": 0.6,
+    "scene": "afasta_e_devolve",
+    "bad_S": false,
+    "error_m": 0.14716867572887501,
+    "S_m": 1.9400000000000002
+  },
+  {
+    "tau_s": 0.6,
+    "scene": "afasta_e_devolve",
+    "bad_S": true,
+    "error_m": 0.19900659435028872,
+    "S_m": 1.9
+  },
+  {
+    "tau_s": 0.6,
+    "scene": "aproxima",
+    "bad_S": false,
+    "error_m": 0.14494242599128218,
+    "S_m": 1.9400000000000002
+  },
+  {
+    "tau_s": 0.6,
+    "scene": "aproxima",
+    "bad_S": true,
+    "error_m": 0.16515378699002306,
+    "S_m": 1.9
+  },
+  {
+    "tau_s": 0.8,
+    "scene": "afasta_e_devolve",
+    "bad_S": false,
+    "error_m": 0.1375368559524539,
+    "S_m": 1.9400000000000002
+  },
+  {
+    "tau_s": 0.8,
+    "scene": "afasta_e_devolve",
+    "bad_S": true,
+    "error_m": 0.18745554297704994,
+    "S_m": 1.9
+  },
+  {
+    "tau_s": 0.8,
+    "scene": "aproxima",
+    "bad_S": false,
+    "error_m": 0.13415604208645007,
+    "S_m": 1.9400000000000002
+  },
+  {
+    "tau_s": 0.8,
+    "scene": "aproxima",
+    "bad_S": true,
+    "error_m": 0.15433907370028505,
+    "S_m": 1.9
+  },
+  {
+    "tau_s": 1.0,
+    "scene": "afasta_e_devolve",
+    "bad_S": false,
+    "error_m": 0.1277660285749978,
+    "S_m": 1.9400000000000002
+  },
+  {
+    "tau_s": 1.0,
+    "scene": "afasta_e_devolve",
+    "bad_S": true,
+    "error_m": 0.17922266714613894,
+    "S_m": 1.9
+  },
+  {
+    "tau_s": 1.0,
+    "scene": "aproxima",
+    "bad_S": false,
+    "error_m": 0.12386124622864028,
+    "S_m": 1.9400000000000002
+  },
+  {
+    "tau_s": 1.0,
+    "scene": "aproxima",
+    "bad_S": true,
+    "error_m": 0.1447816741397785,
+    "S_m": 1.9
+  }
+]
