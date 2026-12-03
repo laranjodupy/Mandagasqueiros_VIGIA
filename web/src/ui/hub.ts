@@ -111,7 +111,7 @@ export async function montarHub(raiz: HTMLElement): Promise<() => void> {
         <em>Demo Day 2026.</em></h1>
       <p class="lead">
         Visão computacional estima a altura da carga, reconstrói o volume de risco em 3D
-        e avisa quando alguém entra na zona de queda. 
+        e avisa quando alguém entra na zona de queda.
       </p>
       <div class="legenda" aria-label="Legenda de estados">
         <span><i class="ponto green"></i>Monitorando</span>

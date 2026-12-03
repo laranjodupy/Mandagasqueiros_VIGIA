@@ -169,7 +169,7 @@ export async function montarTestes(raiz: HTMLElement): Promise<() => void> {
       <div class="eyebrow">Testes</div>
       <h1>Regras e Métricas</h1>
       <p>
-        A seção A é uma <strong>simulação controlada</strong> para mostrar as regras do sistema.<br> 
+        A seção A é uma <strong>simulação controlada</strong> para mostrar as regras do sistema.<br>
         A seção B traz os números dos relatórios reais, sem arredondar promessas.
       </p>
       <div class="aviso-sim"><span class="ponto grey"></span>Seção A · simulação controlada</div>

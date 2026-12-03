@@ -7,7 +7,7 @@ from engine import geo3d
 def novo(): return geo3d.FusaoAltura(0.30, 1.0, 0.5, 5, 1.5)
 def passo(f,n,t0,zp,pok,zg,gok):
     r=None
-    for i in range(n): r=f.atualizar(t0+0.1*i,zp,pok,zg,gok); 
+    for i in range(n): r=f.atualizar(t0+0.1*i,zp,pok,zg,gok);
     return r
 print("T0 numerico do texto: z_prumo=1.0, z_gancho=2.1, prumo_ok -> ",end=""); f=novo(); z,d,fo,rej=f.atualizar(0,1.0,True,2.1,True); print(f"z={z:.2f} div={d:.2f} fonte={fo} rejeitado={rej}")
 f=novo(); fontes=[f.atualizar(0.1*i,1.0,True,1.05,True)[2] for i in range(5)]

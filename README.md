@@ -1,3 +1,7 @@
+# Candidata integrada da Etapa 7
+
+Entrada principal: **frontend/ (Next)**. Demo pública em /; operação protegida em /operacao. Execução, câmera/URL e publicação: [CANDIDATA_ETAPA7](docs/CANDIDATA_ETAPA7.md). O conteúdo abaixo descreve o frontend Vite preservado como referência histórica.
+
 # V.I.G.I.A. — site da demo
 
 Front público (Vite + TypeScript) servido na Vercel, com replay das câmeras

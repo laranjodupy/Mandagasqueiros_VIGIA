@@ -1,4 +1,2 @@
-import Monitor from './monitor';
-export default function Page() {
-  return <Monitor />;
-}
+import PublicDemo from './public-demo';
+export default function Page(){return <PublicDemo/>;}

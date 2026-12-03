@@ -1,0 +1,9 @@
+# Upload only the frontend; never publish local credentials, fixtures or evidence.
+.env*
+.vercel/
+.next/
+node_modules/
+tests/
+scripts/
+*.tsbuildinfo
+ETAPA*.md

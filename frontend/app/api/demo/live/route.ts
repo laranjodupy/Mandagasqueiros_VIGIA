@@ -1,0 +1,10 @@
+import {publicDemo} from '../../../../lib/public-demo';
+export const runtime='nodejs';
+export const dynamic='force-dynamic';
+export const GET=publicDemo;
+export const HEAD=publicDemo;
+export const POST=publicDemo;
+export const PUT=publicDemo;
+export const PATCH=publicDemo;
+export const DELETE=publicDemo;
+export const OPTIONS=publicDemo;
